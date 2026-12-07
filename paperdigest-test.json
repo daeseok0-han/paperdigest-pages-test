@@ -1,0 +1,6 @@
+{
+  "schema": "paperdigest-connectivity-test-v1",
+  "test": true,
+  "title": "PaperDigest 연결 테스트",
+  "message": "Synthetic test fixture. No actual research, account, or company data."
+}
