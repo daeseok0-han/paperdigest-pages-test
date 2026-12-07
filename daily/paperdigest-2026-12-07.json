@@ -1,0 +1,381 @@
+{
+  "schema": "paperdigest-edition-v1",
+  "edition_kind": "daily_curated",
+  "edition_date_kst": "2026-12-07",
+  "iso_week": "2026-W50",
+  "quarter": "2026-Q4",
+  "paperdigest_url": "https://paperdigest-members-staging.tinseokhds.workers.dev/",
+  "selection": {
+    "limit_per_category": 3,
+    "limit_overrides": {
+      "news": 5
+    },
+    "publication_window_days": 7
+  },
+  "sections": [
+    {
+      "id": "hardware-superconducting",
+      "label": "Superconducting qubits",
+      "items": [
+        {
+          "title": "Gate-based Majorana braiding: Quantum simulation and top-transmon proposal",
+          "source": [
+            "arXiv"
+          ],
+          "published_date": "2026-12-04",
+          "source_url": "https://arxiv.org/abs/2612.07481v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 마요라나 제로 모드(MZM)의 비아벨 통계성을 검증하기 위한 T-접합 기반 브레이딩 프로토콜을 게이트 기반 양자 시뮬레이션으로 구현했습니다. IBM의 양자 프로세서(ibm_fez)를 사용하여 기존의 단열적 방식이 아닌 비단열적인 새로운 브레이딩 대안을 제시했습니다.",
+            "significance": "토폴로지 양자 컴퓨팅의 핵심인 마요라나 브레이딩을 기존의 단열적 혹은 측정 기반 프레임워크를 넘어 게이트 기반 양자 회로로 시뮬레이션했다는 점에서 의의가 있습니다. 이는 실제 하드웨어에서 오류 완화 기술을 통해 이론적 예측치에 근접한 충실도(fidelity)를 구현함으로써 마요라나-트랜스몬 아키텍처 실현의 가능성을 제시합니다.",
+            "methods": "조던-위그너 변환을 통해 마요라나 모델을 4-큐비트 시스템에 매핑하고, 트로터 분해(Trotterization)를 통해 시간 진화 연산자를 회로화했습니다. 실험 검증을 위해 ibm_fez 프로세서상에서 동적 디커플링(DD), 파울리 트윌링(PT), 제로 노이즈 외삽법(icZNE) 등의 오류 완화 기법을 적용하여 최소 게이트 충실도를 측정했습니다.",
+            "conclusions": "수치 시뮬레이션 결과, 적은 수의 트로터 단계만으로도 높은 충실도의 브레이딩 구현이 가능한 '스위트 스팟(sweet spot)' 영역을 발견했습니다. 실험적으로는 icZNE 기법을 통해 노이즈를 제거한 결과, 평균 약 0.82의 높은 게이트 충실도를 달성하여 이론적 예측값과 실험값 간의 편차를 크게 줄였습니다.",
+            "limitations": "본 연구의 실험은 토폴로지적 보호가 결여된 가상 마요라나 상태를 다루고 있어 하드웨어 자체의 노이즈와 결어긋남(decoherence) 문제에 취약합니다. 또한 제시된 결과는 4-큐비트 규모의 특정 시뮬레이션 환경 내에서의 최적화된 사례이며, 더 큰 규모의 시스템이나 물리적 토폴로지 환경으로의 완전한 확장은 후속 연구의 영역입니다.",
+            "evidence_url": "https://arxiv.org/html/2612.07481"
+          }
+        },
+        {
+          "title": "Structure-dependent squeezing and readout performance of Josephson array parametric amplifiers: Kerr-free SNAIL cells outperform fluxonium and Blochnium",
+          "source": [
+            "arXiv"
+          ],
+          "published_date": "2026-12-01",
+          "source_url": "https://arxiv.org/abs/2612.02174",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 조셉슨 배열 파라메트릭 증폭기(JPA)의 성능이 내부 비선형 소자인 SNAIL, 플럭소늄(fluxonium), 블로크늄(Blochnium)의 구조적 차이에 따라 어떻게 달라지는지 체계적으로 분석하였다. 동일한 배열 조건에서 각 소자의 포텐셜 형태와 Kerr 계수가 증폭 특성 및 압축 지점에 미치는 영향을 조사하였다.",
+            "significance": "Kerr 계수를 0으로 제어할 수 있는 구조는 오직 beta_L < 1인 SNAIL뿐임을 규명하여, 고성능 양자 증폭기 설계의 명확한 기준을 제시했다. 이는 기존의 범용적인 증폭기 설계 방식을 넘어, 구조적 특성이 양자 정보 처리의 핵심인 압축 및 판독 성능에 직접적으로 기여함을 증명했다.",
+            "methods": "20개의 동일한 셀로 구성된 7GHz 배열 증폭기를 구현하고, 정확한 셀 포텐셜을 기반으로 3파 혼합(3WM) 및 Kerr 계수를 유도하였다. 하모닉 밸런스(harmonic-balance) 및 마스터 방정식(master-equation) 시뮬레이션을 통해 이득, 대역폭, 노이즈, 압축 지점 및 압축(squeezing) 성능을 평가하였다.",
+            "conclusions": "모든 구조가 20dB 이득과 0.499의 추가 노이즈를 달성했으나, SNAIL은 최대 -22.2dB의 압축을 기록하여 플럭소늄(-17.6dB) 및 블로크늄(-18.0dB)보다 우수한 성능을 보였다. SNAIL은 단일 우물 포텐셜을 가져 이력 현상이 없는 안정적인 동작을 보장하는 반면, 다른 구조들은 다중 우물에 의한 불안정성 가능성이 존재한다.",
+            "limitations": "본 분석은 20개의 셀을 가진 특정 설계 조건하에 수행되었으며, 저자들은 증폭 성능의 차이가 구조적 근본 원인에 기인함을 강조했으나 배열 크기나 다른 동작 조건에서의 일반화된 확장성에 대해서는 추가 논의가 필요하다.",
+            "evidence_url": "https://arxiv.org/html/2612.02174v1"
+          }
+        },
+        {
+          "title": "Surface-code logical operations on a superconducting quantum processor",
+          "source": [
+            "Science"
+          ],
+          "published_date": "2026-12-03",
+          "source_url": "https://www.science.org/doi/abs/10.1126/science.aek2102",
+          "type": "journal",
+          "analysis": {
+            "evidence": "abstract",
+            "summary": "본 논문은 초전도 양자 프로세서 상에서 표면 코드(surface-code)를 활용한 논리적 양자 연산을 구현하고 그 성능을 검증하는 연구를 수행했습니다. 물리적 큐비트의 오류를 억제하여 논리적 큐비트 수준의 연산 정확도를 확보하는 과정을 다룹니다.",
+            "significance": "오류 수정이 가능한 양자 컴퓨터의 실현을 위해 필수적인 논리적 게이트 연산의 타당성을 입증했다는 점에서 의의가 큽니다. 이는 대규모 확장 가능한 양자 컴퓨팅 아키텍처 구축을 위한 핵심 이정표를 제시합니다.",
+            "methods": "제공된 초록 정보만으로는 구체적인 실험 설계, 사용된 하드웨어 사양 및 검증 알고리즘에 대한 상세 정보를 확인할 수 없습니다.",
+            "conclusions": "초전도 기반 프로세서에서 논리적 연산의 구현 가능성을 보여주었으며, 이는 표면 코드 기반의 오류 수정 기법이 실질적인 컴퓨팅 환경에서 작동할 수 있음을 시사합니다.",
+            "limitations": "제공된 정보가 초록에 한정되어 있어, 구체적인 실험적 한계점이나 논리적 오류율의 수치적 분석 및 외부 노이즈에 대한 견고성 등의 제약 사항은 확인할 수 없습니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hardware-atomic",
+      "label": "Neutral atoms & trapped ions",
+      "items": [
+        {
+          "title": "Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays",
+          "source": [
+            "arXiv"
+          ],
+          "published_date": "2026-12-04",
+          "source_url": "https://arxiv.org/abs/2612.07454v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 재구성 가능한 중성 원자 배열을 활용하여 양자 저밀도 패리티 검사(qLDPC) 코드를 구현하기 위한 아키텍처와 컴파일 파이프라인을 제안합니다. ECC-256 암호화 알고리즘을 벤치마크로 삼아, 논리 회로를 Pauli-product 측정으로 변환하고 증후군 추출에 필요한 원자 구성을 도출하는 과정을 조사했습니다.",
+            "significance": "본 연구는 대규모 오류 수정이 가능한 양자 컴퓨터 설계를 위한 실질적인 자원 추정치를 제공합니다. 특히 범용 양자 알고리즘 수행을 위해 qLDPC 코드 기반 아키텍처와 중성 원자 하드웨어 간의 공간적 효율성을 정량적으로 분석했다는 점에 의의가 있습니다.",
+            "methods": "CSS 코드의 Pauli-product 측정을 위해 기존 기술인 가젯(gadget) 구성 방법을 적용하고, 일반화된 자전거(GB) 코드의 자기 동형 사상을 활용하여 필요한 시드 연산자 세트를 최적화했습니다. 이를 바탕으로 1,200개의 논리 큐비트와 9x10^7개의 Toffoli 게이트를 갖는 ECC-256 알고리즘 수행을 위한 증후군 추출 및 하드웨어 자원을 컴파일했습니다.",
+            "conclusions": "[[510, 16, 24]] GB 코드를 기반으로 분석한 결과, 알고리즘 구현에 180일의 시간과 101,900개의 물리적 큐비트가 필요함을 보고했습니다. 증후군 추출 라운드당 11.7ms의 시간이 소요되며, 원자 이동 과정이 전체 런타임에서 지배적인 비중을 차지하는 것으로 나타났습니다.",
+            "limitations": "본 분석은 특정 자원 추정치와 가정(예: 독립적이고 동일한 오류 확률)에 기반하고 있으며, 사용된 증후군 추출 라운드 시간 및 하드웨어 모델의 보수적인 설정에 따라 실제 성능은 변동될 수 있습니다. 또한 매직 상태 준비를 위한 증류 과정과 회로 컴파일 시의 세부 최적화는 외부 참고 자료에 의존하고 있습니다.",
+            "evidence_url": "https://arxiv.org/html/2612.07454"
+          }
+        },
+        {
+          "title": "An Out-of-Lamb-Dicke Optimization Scheme for Multi-Level Trapped-Ion Gates",
+          "source": [
+            "arXiv"
+          ],
+          "published_date": "2026-12-03",
+          "source_url": "https://arxiv.org/abs/2612.06039v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 트랩 이온 시스템에서 다중 레벨 얽힘 게이트 수행 시 발생하는 Lamb-Dicke 근사 파괴(OOLD) 문제를 해결하기 위한 효율적인 펄스 최적화 기법을 제시합니다. 연구진은 5차 Magnus 확장을 기반으로 OOLD 효과를 최소화하는 펄스 시퀀스를 설계하고 이를 통해 게이트 불충실도(infidelity)를 개선하였습니다.",
+            "significance": "다중 레벨 얽힘 게이트는 이온 수를 늘리지 않고도 양자 시스템의 성능을 향상할 수 있는 핵심 기술입니다. 본 연구의 펄스 성형 기법은 기존 게이트에서 발생하는 OOLD 오류를 실질적으로 억제하여 고충실도 양자 연산을 구현하기 위한 구체적인 경로를 제공합니다.",
+            "methods": "연구진은 OOLD 오류의 주요 기여분을 포착하는 반분석적(semi-analytic) 표현식을 유도하고, 이를 바탕으로 라만 진폭, 주파수, 위상을 변수로 하는 최적화 문제를 설정하였습니다. 제안된 펄스 시퀀스의 유효성은 QuTiP 시뮬레이션 및 단일 이온 실험을 통해 위상 공간 궤적의 안정성을 확인하는 방식으로 검증되었습니다.",
+            "conclusions": "수치적 결과에 따르면 최적화된 펄스 시퀀스는 특정 다중 레벨 게이트에서 불충실도를 약 2차수(two-order-of-magnitude)까지 감소시켰습니다. 실험적으로도 세 개의 내부 상태에 대한 위상 공간 궤적이 OOLD 효과로부터 효과적으로 격리됨을 입증하여 제안 기법의 실용성을 확인하였습니다.",
+            "limitations": "최적화 과정은 주로 단일 타겟 상태의 불충실도 감소에 초점을 맞추고 있으며, 모든 가능한 코드 공간 내 상태에 대한 일반화는 수치적 검증에 의존합니다. 또한, RWA(회전파 근사)에서 제외된 반대 회전 항들이 추가적인 오류를 발생시킬 수 있으므로, 실제 구현 시 미세한 보정이 필요합니다.",
+            "evidence_url": "https://arxiv.org/html/2612.06039"
+          }
+        },
+        {
+          "title": "Error Detection versus Zero-Noise Extrapolation for Logical CCZ Magic in the [[8,3,2]] Code on Heavy-Hex and Trapped-Ion Processors",
+          "source": [
+            "arXiv"
+          ],
+          "published_date": "2026-12-02",
+          "source_url": "https://arxiv.org/abs/2612.04259v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "abstract",
+            "summary": "본 연구는 [[8,3,2]] 3D 컬러 코드에서 CCZ 게이트의 논리적 비안정성(magic)을 인증하기 위한 단일 블록 파울리 판독 및 벨 측정 기법을 제시합니다. 또한 IBM Heron r2 및 IonQ Forte 프로세서를 활용하여 오류 탐지 방식과 게이트 폴딩 기반의 영-노이즈 외삽법(ZNE) 성능을 비교 벤치마킹했습니다.",
+            "significance": "본 연구는 별도의 포스트 셀렉션 없이 논리적 매직을 인증할 수 있는 실험적 근거를 마련했다는 점에서 의의가 있습니다. 이는 복잡한 오류 정정 코드 환경에서 게이트의 신뢰성을 검증하는 효율적인 대안을 제시합니다.",
+            "methods": "제공된 초록에는 구체적인 방법론적 상세 수치와 실험 횟수(IBM Heron r2, IonQ Forte 등)는 언급되어 있으나, 전체적인 방법론의 전 과정이나 검증 알고리즘의 세부 구현 방식에 대한 기술적 설명은 초록 범위를 벗어나므로 확인이 불가합니다.",
+            "conclusions": "실험 결과 IBM Heron r2 시스템에서 100% 수용률(무포스트 셀렉션)로 약 87% 이상의 높은 수준에서 논리적 매직을 인증하는 데 성공했습니다. 또한 8큐비트 디코더의 모든 신드롬 섹터에서 83.33%의 승률 상한이 유지됨을 증명했습니다.",
+            "limitations": "초록 내 정보만으로는 전체적인 연구 방법론의 구성 및 본 연구가 고려하지 않은 하드웨어적 제약 사항에 대한 상세 내용을 파악할 수 없습니다. 따라서 방법론의 확장성과 하드웨어 종속성에 대한 한계점은 초록 정보만으로 확인이 불가합니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hardware-silicon-spin",
+      "label": "Silicon spin qubits",
+      "items": [
+        {
+          "title": "All-electrical quantum control of a silicon MOS qubit array via intrinsic spin-orbit coupling",
+          "source": [
+            "arXiv"
+          ],
+          "published_date": "2026-12-04",
+          "source_url": "https://arxiv.org/abs/2612.07449v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 산업용 300mm 웨이퍼 공정으로 제작된 실리콘 MOS 큐비트 배열에서 별도의 마이크로파 안테나나 자석 없이, 기존 양자점 형성 게이트를 이용한 전기적 스핀 제어를 구현했습니다. 실리콘-산화물 계면의 고유한 스핀-궤도 결합(SOC)을 활용하여 4개 큐비트 모두를 성공적으로 구동했습니다.",
+            "significance": "외부 제어 구조물 없이 게이트 전극만으로 스핀을 제어함으로써 대규모 큐비트 확장 시 발생하는 공간 및 배선 복잡도 문제를 크게 완화했습니다. 또한, 전자 점유 수를 조절하여 라비 진동수와 게이트 충실도를 최적화할 수 있음을 입증하여 파운드리 공정 기반 양자 프로세서 설계의 효율성을 높였습니다.",
+            "methods": "imec의 오버랩 게이트 평면형 MOS 공정으로 제작된 28Si 동위원소 농축 웨이퍼를 사용했습니다. 각 큐비트의 플런저 게이트에 직접 마이크로파 신호를 인가하여 전기적 구동을 수행했으며, 전하 안정성 다이어그램을 통한 점유 수 제어와 에너지 선택적 스핀-전하 변환으로 스핀을 측정했습니다.",
+            "conclusions": "4개 큐비트 배열에서 최대 99.53%의 단일 큐비트 게이트 충실도를 달성하였으며, 이는 기존 안테나 기반 제어 방식과 대등한 성능입니다. 전자 점유 수를 변화시켜 특정 사이트에서 라비 진동수를 0.14MHz에서 1.03MHz로 향상시키는 등 튜닝 가능성을 확인했습니다.",
+            "limitations": "제시된 충실도 저하는 주로 비간섭성(dephasing) 및 라모어 진동수의 드리프트 현상에 기인합니다. 또한 전자 점유 수 조절에 따른 최적화가 모든 큐비트 사이트에서 균일하게 나타나지 않으며, 사이트별로 최적의 운용 조건이 다를 수 있다는 점을 시사합니다.",
+            "evidence_url": "https://arxiv.org/html/2612.07449"
+          }
+        },
+        {
+          "title": "Evolutionary optimization of micromagnet geometry for balancing spin qubit performance and addressability",
+          "source": [
+            "arXiv"
+          ],
+          "published_date": "2026-12-01",
+          "source_url": "https://arxiv.org/abs/2612.01272",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "abstract",
+            "summary": "본 연구는 마이크로마그넷을 활용한 전기쌍극자 스핀 공명(EDSR) 시스템에서 큐비트 성능과 개별 제어성을 동시에 최적화하기 위한 마이크로마그넷 형상 설계 연구를 수행했습니다. 다중 양자점 배열을 대상으로 큐비트 성능 지표인 품질 계수(Q)를 극대화하는 최적 형상을 탐색했습니다.",
+            "significance": "실리콘 스핀 큐비트의 대규모 배열로 나아가는 과정에서 마이크로마그넷 설계의 중요성을 강조하며, 진화 알고리즘을 적용해 복잡한 설계 공간 내에서 성능과 제어성 사이의 트레이드오프를 체계적으로 해결할 수 있는 방법론을 제시했습니다.",
+            "methods": "방법론에 대한 구체적인 시뮬레이션 환경이나 물리적 모델은 초록 내에 기술되지 않아 확인이 불가능합니다. 다만 진화 알고리즘을 사용해 최적의 기하학적 형상을 도출했다는 점을 명시하고 있습니다.",
+            "conclusions": "연구 결과, 10.4의 최대 Q값과 넓은 허용 오차 면적(6800 nm^2)을 가진 범용적 모델과, 370의 높은 최대 Q값을 제공하지만 정밀한 위치 정렬이 필요한 모델 등 두 가지 최적 설계안을 도출했습니다. 이는 마이크로마그넷 설계 시 성능과 제어성 사이에서 설계 목적에 따른 선택이 가능함을 시사합니다.",
+            "limitations": "제시된 결과는 추상적인 최적화 모델에 기반하고 있으며, 실제 소자 제작 환경에서의 공정 오차나 물리적 간섭 등 실험적 환경에서의 제약 사항에 대해서는 언급된 바가 없어 확인이 불가능합니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hardware-photonic",
+      "label": "Photonic qubits",
+      "items": [
+        {
+          "title": "Quantum Energetic Advantage before Computational Advantage in Boson Sampling",
+          "source": [
+            "PRL"
+          ],
+          "published_date": "2026-12-04",
+          "source_url": "https://link.aps.org/doi/10.1103/8jyg-m72v",
+          "type": "journal",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 광자 기반 보존 샘플링(Boson Sampling)을 사례로 광학 양자 컴퓨터의 에너지 효율성을 정량적으로 분석했습니다. 양자 우위 도달 이전 단계에서도 에너지 소비 측면에서 고전적 슈퍼컴퓨터를 앞설 수 있는 '양자 에너지 우위(Quantum Energetic Advantage)'의 존재를 입증했습니다.",
+            "significance": "본 연구는 양자 우위를 단순히 연산 속도(Run-time) 관점에서만 평가하는 기존의 한계를 넘어, 에너지 효율성을 독립적이고 상호 보완적인 새로운 벤치마크 지표로 제시했습니다. 이는 차세대 양자 기술의 확장성과 지속 가능한 개발 방향을 결정하는 핵심 기준이 될 것입니다.",
+            "methods": "냉동기 전력, 레이저 효율, 제어 전자 장치 소비를 포함한 풀스택 자원 모델과 'Metric–Noise–Resource' 방법론을 적용했습니다. 고전적 시뮬레이션 비용은 현존하는 가장 에너지 효율적인 슈퍼컴퓨터와 최신 알고리즘의 하한치를 가정하여 보수적으로 산정했습니다.",
+            "conclusions": "광자 기반 보존 샘플링 실험에서 샘플당 에너지 비용이 고전 알고리즘보다 더 유리하게 확장될 수 있음을 확인했습니다. 이러한 에너지 우위는 연산 속도 측면에서의 양자 우위보다 먼저 나타날 수 있으며, 현재의 광학 기술로도 실험적 구현이 가능한 목표임을 시사합니다.",
+            "limitations": "고전적 에너지 소비 비용은 가장 효율적인 하드웨어를 가정하여 산출했으므로, 실제보다 낮게 추정되었을 가능성이 존재합니다. 반면, 양자 플랫폼의 에너지 효율은 향후 냉각 전략 개선이나 소스 집적도 최적화를 통해 더욱 향상될 여지가 있습니다.",
+            "evidence_url": "https://arxiv.org/html/2601.08068"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cryogenic-cmos",
+      "label": "Cryogenic CMOS",
+      "items": []
+    },
+    {
+      "id": "qec-and-control",
+      "label": "QEC & control",
+      "items": [
+        {
+          "title": "SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders",
+          "source": [
+            "arXiv"
+          ],
+          "published_date": "2026-12-04",
+          "source_url": "https://arxiv.org/abs/2612.07034v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 신경망 양자 오류 정정(QEC) 디코더를 위해 하드웨어 기반의 합성 벤치마크 데이터셋인 'SynQBench'를 제안합니다. 기존의 단순화된 노이즈 모델이 가진 물리적 불일치를 해결하기 위해 실제 프로세서의 하드웨어 프로파일과 통계적 보정 기법을 결합하여 고품질의 라벨링된 증후군(syndrome) 데이터를 생성합니다.",
+            "significance": "기존 연구들이 주로 사용하는 균일 노이즈 가정의 한계를 극복하고, 하드웨어 특성을 반영한 표준화된 벤치마크를 제공함으로써 디코더의 성능 평가와 훈련의 신뢰성을 크게 향상시켰습니다. 특히 실제 양자 프로세서의 공간적, 시간적 상관관계를 재현하여 시뮬레이션과 실제 하드웨어 간의 성능 격차를 줄이는 데 기여합니다.",
+            "methods": "PAEMS 프레임워크를 기반으로 각 큐비트와 커플러의 하드웨어 프로파일(결맞음 시간, 게이트 오류율 등)을 결합한 회로 수준의 노이즈 모델을 구축했습니다. 이후 실제 하드웨어의 증후군 통계 데이터를 활용하여 노이즈 모델의 일부 매개변수를 보정(calibration)함으로써 통계적 충실도를 최적화했습니다.",
+            "conclusions": "Google의 Willow 프로세서 데이터를 사용한 검증 결과, SynQBench는 기존 SI1000 모델 대비 검출기 사건 발생률의 평균 절대 오차(MAE)를 8.2배 감소시켰습니다. 또한, 하드웨어의 공간적 및 시간적 상관관계를 더 정확하게 모사하여 훈련된 디코더가 실제 하드웨어에서 더 낮은 논리적 오류율을 달성함을 확인했습니다.",
+            "limitations": "제시된 결과는 거리-5(distance-5), 10라운드, X-기저 표면 코드(surface code) 실험에 한정되어 있습니다. 보정 과정에서 하드웨어 노이즈의 진화나 누설(leakage), 크로스토크와 같은 동적 환경 요인이 모델에 완전히 포괄되지 않을 가능성이 존재합니다.",
+            "evidence_url": "https://arxiv.org/html/2612.07034"
+          }
+        },
+        {
+          "title": "Cluster Decoders Part I: Near-Optimality on the Surface Code",
+          "source": [
+            "arXiv"
+          ],
+          "published_date": "2026-12-03",
+          "source_url": "https://arxiv.org/abs/2612.06400v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "이 연구는 양자 오류 정정의 복호화 문제를 통계역학적 관점에서 재해석하여, 파티션 함수를 하드코어 폴리머 가스의 클러스터 전개로 변환한 새로운 복호화 패밀리를 제안합니다. 이를 통해 기존의 최소 가중치 완벽 매칭(MWPM)을 일반화한 '최소 가중치 클러스터링'과 유동성을 고려한 '클러스터-스왑(cluster-swap) 복호기'를 개발했습니다.",
+            "significance": "본 연구는 복호화 과정을 재규격화군(renormalization group) 흐름과 연결하여 오류 정정의 이론적 한계에 근접하는 성능을 보였습니다. 특히, 최대 가능도(MLE) 복호기와 최적 복호기(MLD) 사이의 논리적 오류 격차를 상당 부분 해소하며 수치적 성능 향상을 입증했습니다.",
+            "methods": "회전된 표면 코드(rotated surface code) 환경에서 회로 수준의 디폴라라이징 노이즈를 가정하고, Stim 시뮬레이터를 사용하여 메모리 실험을 수행했습니다. 클러스터 전개에서 유도된 다양한 절단(truncation) 기법을 사용하여 최소 가중치 클러스터링과 클러스터-스왑 복호기의 오류 억제 성능을 검증했습니다.",
+            "conclusions": "회전된 표면 코드에서 클러스터-스왑 복호기는 0.962(3)%의 임계값을 달성하여 0.795(1)%인 MWPM을 크게 상회했습니다. 또한, 물리적 오류율이 높은 구간에서도 최적 복호기에 근접하는 정확도를 보이며, 기존의 탐색 기반 복호기인 Tesseract 대비 효율성과 정확도 면에서 우위를 점했습니다.",
+            "limitations": "현재의 클러스터-스왑 복호기 구현은 실시간 복호가 불가능하며, 라운드당 수십 마이크로초에서 1초 이상의 시간이 소요되는 연산 지연 문제가 있습니다. 또한, 복호기를 구동하기 위해 수백 기가바이트 규모의 라이브러리와 사전 계산이 필요하다는 실용적 한계가 존재합니다.",
+            "evidence_url": "https://arxiv.org/html/2612.06400"
+          }
+        },
+        {
+          "title": "Spectral Recovery Learning for Measurement-Free Quantum Error Correction",
+          "source": [
+            "arXiv"
+          ],
+          "published_date": "2026-12-04",
+          "source_url": "https://arxiv.org/abs/2612.07634v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 양자 오류 정정(QEC)을 상태 복구 문제가 아닌 Pauli 전송 행렬(PTM) 표현 내의 스펙트럼 재구성 문제로 재정의하는 Spectral Recovery Learning(SRL) 프레임워크를 제안합니다. 매개변수화된 양자 회로(PQC) 기반의 양자 오토인코더(QAE)를 사용하여 노이즈가 있는 Pauli 모드를 혼합함으로써, 전체 충실도가 아닌 코드 공간 복구 및 논리 정보 보존에 최적화된 스펙트럼 손실 함수를 적용합니다.",
+            "significance": "기존 신드롬 기반 QEC와 달리 고정된 측정 설정만으로 효율적인 오류 정정이 가능하며, 전역 충실도 최적화보다 훨씬 유리한 최적화 환경을 제공합니다. 특히 편향된 상관관계가 있는 위상 감쇠나 결합된 노이즈 모델에서 별도의 재설계 없이도 고정된 코드와 결합하여 기존 베이스라인을 상회하는 성능을 입증했습니다.",
+            "methods": "Steane, Perfect, 반복 코드 등을 대상으로 감극 노이즈, 상관관계가 있는 가우시안 위상 감쇠, 진폭 감쇠가 포함된 결합 노이즈 모델에서 SRL을 검증하였습니다. PQC 아키텍처를 사용하여 특정 노이즈 구성에서 복구 회로를 훈련한 뒤, 재훈련 없이 다양한 노이즈 파라미터 범위에서 표준 신드롬 기반 QEC 및 Petz 복구 방식과 성능을 비교했습니다.",
+            "conclusions": "SRL은 고전적인 신드롬 기반 QEC보다 높은 논리 상태 충실도를 달성하며, 특히 상관관계가 있는 위상 감쇠 환경에서 비대칭적 모드 혼합을 통해 결맞음 노이즈를 효과적으로 보정함을 확인했습니다. 결합 노이즈 환경에서도 단일 훈련으로 다양한 노이즈 분포에 대해 강건한 성능을 보이며 오류 정정 효율성을 향상시켰습니다.",
+            "limitations": "단일 지점 훈련 방식을 사용하므로 노이즈 구성이 훈련 설정과 크게 달라질 경우 Petz 복구 모델에 비해 성능이 저하될 수 있는 한계가 있습니다. 또한 직접적인 하드웨어 훈련을 선택할 경우 측정 및 최적화 비용이 상당하며, 복구 회로 구현 자체에 발생하는 노이즈와 비용에 대한 고려가 추가적으로 요구됩니다.",
+            "evidence_url": "https://arxiv.org/html/2612.07634"
+          }
+        }
+      ]
+    },
+    {
+      "id": "algorithms-and-software",
+      "label": "Algorithms & software",
+      "items": [
+        {
+          "title": "Variational quantum computation of hyperfine structure and Zeeman splitting in hydrogen and alkali atoms",
+          "source": [
+            "arXiv"
+          ],
+          "published_date": "2026-12-04",
+          "source_url": "https://arxiv.org/abs/2612.07349v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 수소 및 알칼리 금속 동위원소(Li, Na, K, Rb)의 초미세 구조와 Zeeman 분할을 변분 양자 알고리즘으로 분석했습니다. 하이젠베르크/Zeeman 상호작용이 포함된 원자 해밀토니안을 큐비트 연산자로 매핑하고, VQE와 VQD를 사용하여 자기장 강도에 따른 에너지 준위 변화를 시뮬레이션했습니다.",
+            "significance": "원자 분광학 문제를 NISQ 장치에서 처리하기 위한 변분 양자 알고리즘의 유효성을 입증했습니다. 특히 기초 상태와 들뜬 상태 에너지 추정을 위한 방법론을 확립하고, 노이즈 환경에서의 성능 변화를 분석함으로써 양자 알고리즘의 원자 물리 응용 가능성을 제시했습니다.",
+            "methods": "수소는 2큐비트, 알칼리 금속은 3큐비트 회로를 사용하여 매핑했습니다. VQE로는 기초 상태 에너지를, VQD로는 오버랩 기반 페널티 항을 추가하여 들뜬 상태 에너지를 추정했습니다. 검증을 위해 Breit-Rabi 해석적 해와 비교하고, Kraus 채널을 이용한 진폭 및 위상 감쇠 모델을 적용하여 데코히런스 영향을 분석했습니다.",
+            "conclusions": "제안된 알고리즘은 Breit-Rabi 모델 결과와 높은 일치도를 보이며 자기장 변화에 따른 에너지 준위 진화를 정확히 포착했습니다. 큐비트 수가 증가할수록 회로 깊이와 최적화 비용이 늘어나며, 게이트 수준의 데코히런스가 에너지 추정치 및 상태 충실도(fidelity)에 미치는 영향을 확인했습니다.",
+            "limitations": "모든 실험은 물리적 양자 하드웨어가 아닌 클래식 상태 벡터 및 밀도 행렬 프레임워크를 기반으로 수행된 시뮬레이션입니다. 연구의 범위는 제한된 큐비트 시스템에 국한되었으며, 실제 NISQ 장치에서의 오류 완화 기술이나 복잡한 다전자 시스템에 대한 적용은 향후 과제로 남겨두었습니다.",
+            "evidence_url": "https://arxiv.org/html/2612.07349"
+          }
+        },
+        {
+          "title": "End-to-End Machine Learning Method of Optimizing Quantum Circuit using ZX-Calculus",
+          "source": [
+            "arXiv"
+          ],
+          "published_date": "2026-12-04",
+          "source_url": "https://arxiv.org/abs/2612.07437v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 ZX-calculus 기반의 양자 회로 최적화를 위해 머신러닝 에이전트를 도입한 End-to-End 학습 프레임워크를 제안합니다. ZX-다이어그램으로부터 회로를 추출하는 추출기(extractor)와 회로를 최적화하는 최적화기(optimizer)를 강화학습으로 학습시켜 휴리스틱 전략 없이 회로를 간소화합니다.",
+            "significance": "ZX-calculus의 핵심 난제였던 다이어그램의 회로 추출 과정을 자동화하여, 인간의 휴리스틱 설계에 의존하지 않는 범용적인 최적화 워크플로우를 구축했습니다. 또한 가변적인 정규화 목적 함수를 통해 T-게이트, 2-큐비트 게이트 등 사용자가 원하는 우선순위에 맞춘 회로 최적화 정책을 유연하게 구현할 수 있습니다.",
+            "methods": "양자 회로 최적화 과정을 마르코프 결정 과정(MDP)으로 정의하고, ZX-다이어그램의 재작성 규칙을 행동 공간으로 구성하여 에이전트를 학습시켰습니다. 추출기와 최적화기를 다단계 학습 프레임워크로 통합하였으며, 학습된 모델의 성능은 랜덤 생성된 클리포드(Clifford) 및 클리포드+T 회로 데이터셋을 사용하여 PyZX 라이브러리의 고전 알고리즘과 비교 검증하였습니다.",
+            "conclusions": "수치 실험 결과, 클리포드 회로에서 제안 기법은 기존 PyZX보다 2-큐비트 및 전체 게이트 감소 성능이 우수함을 보였습니다. 클리포드+T 회로에서는 T-게이트 감소 성능은 다소 낮으나, 2-큐비트 및 전체 게이트 감소 측면에서 PyZX 대비 유의미한 성능 향상을 달성했습니다.",
+            "limitations": "현재 학습 복잡도 관리 차원에서 오일러 분해 규칙을 제외하고 스파이더의 위상을 2의 거듭제곱배로 제한하는 등 재작성 규칙의 범위를 일부 한정하였습니다. 일반적인 규칙을 모두 지원하려면 정교한 위상 인코딩과 행동 매개변수화 방식의 추가 연구가 필요합니다.",
+            "evidence_url": "https://arxiv.org/html/2612.07437"
+          }
+        },
+        {
+          "title": "Improved quantum algorithm for factoring integers with Jacobi symbol",
+          "source": [
+            "arXiv"
+          ],
+          "published_date": "2026-12-03",
+          "source_url": "https://arxiv.org/abs/2612.06046v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "abstract",
+            "summary": "본 논문은 야코비 기호(Jacobi symbol) 계산 절차를 개선하여 정수 인수분해 알고리즘의 자원 효율성을 최적화하는 방안을 제시합니다. 기존 연구를 바탕으로 큐비트 수와 토폴리 게이트 수를 절반으로 줄인 향상된 알고리즘을 설계하였습니다.",
+            "significance": "암호학 및 계산 정수론에서 중요한 문제인 정수 인수분해의 자원 효율성을 극적으로 개선했다는 점에 의의가 있습니다. 이는 양자 알고리즘이 실제 구현 시 직면하는 하드웨어 제약을 완화하는 데 기여합니다.",
+            "methods": "제공된 초록에는 방법론의 세부 구현 절차에 대한 구체적인 기술적 단계가 명시되지 않아 확인이 불가합니다. 다만, Mukhopadhyay 등의 비복원 나눗셈 알고리즘을 활용한 전처리 및 LLL 격자 축소를 이용한 고전적 후처리 과정을 도입했음이 언급되어 있습니다.",
+            "conclusions": "야코비 기호 계산 과정을 최적화함으로써 전체 인수분해 알고리즘에서 요구되는 큐비트와 토폴리 게이트의 수를 기존 대비 50% 절감하는 성과를 달성하였습니다.",
+            "limitations": "초록 정보만으로는 알고리즘의 상세 구조나 특정 규모의 정수에 대한 실험적 성능 검증 결과, 또는 다양한 환경에서의 확장 가능성에 대한 한계점을 확인하기 어렵습니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "News",
+      "items": [
+        {
+          "title": "Infleqtion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Build 1,000-Qubit Dual-Species Neutral-Atom System",
+          "source": [
+            "Quantum Computing Report"
+          ],
+          "published_date": "2026-12-07",
+          "source_url": "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system/",
+          "type": "news",
+          "analysis": null
+        },
+        {
+          "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+          "source": [
+            "The Quantum Insider"
+          ],
+          "published_date": "2026-12-06",
+          "source_url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
+          "type": "news",
+          "analysis": null
+        },
+        {
+          "title": "Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane",
+          "source": [
+            "Quantum Computing Report"
+          ],
+          "published_date": "2026-12-06",
+          "source_url": "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane/",
+          "type": "news",
+          "analysis": null
+        },
+        {
+          "title": "Aegiq Secures £14 Million ($18.2 Million USD) UK ProQure Contract to Build Rack-Scale Photonic Quantum Testbed",
+          "source": [
+            "Quantum Computing Report"
+          ],
+          "published_date": "2026-12-06",
+          "source_url": "https://quantumcomputingreport.com/aegiq-secures-14-million-18-2-million-usd-uk-proqure-contract-to-build-rack-scale-photonic-quantum-testbed/",
+          "type": "news",
+          "analysis": null
+        },
+        {
+          "title": "IQM Selected to Lead £14 Million ($18.2 Million USD) UK ProQure Consortium for Superconducting Quantum Testbed",
+          "source": [
+            "Quantum Computing Report"
+          ],
+          "published_date": "2026-12-06",
+          "source_url": "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed/",
+          "type": "news",
+          "analysis": null
+        }
+      ]
+    }
+  ],
+  "analysis_status": "partial"
+}
