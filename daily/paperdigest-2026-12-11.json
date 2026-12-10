@@ -1,0 +1,450 @@
+{
+  "schema": "paperdigest-edition-v1",
+  "edition_kind": "daily_curated",
+  "edition_date_kst": "2026-12-11",
+  "iso_week": "2026-W50",
+  "quarter": "2026-Q4",
+  "paperdigest_url": "https://paperdigest-members-staging.tinseokhds.workers.dev/",
+  "selection": {
+    "limit_per_category": 3,
+    "limit_overrides": {
+      "news": 10
+    },
+    "publication_window_days": 7
+  },
+  "sections": [
+    {
+      "id": "hardware-superconducting",
+      "label": "Superconducting qubits",
+      "items": [
+        {
+          "title": "Berezinskii-Kosterlitz-Thouless quantum criticality in a superconducting circuit-QED architecture",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: School of Physical Sciences, Indian Association for the Cultivation of Science, Kolkata 700032, India; Affiliation: Centre for Quantum Engineering, Research and Education (CQuERE), TCG CREST, Salt Lake, Kolkata 700091, India",
+          "published_date": "2026-12-08",
+          "source_url": "https://arxiv.org/abs/2612.13421v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 초전도 회로 QED 플랫폼 내 1차원 다중 연결 제인스-커밍스(JC) 격자에서 베레진스키-코스털리츠-사울레스(BKT) 양자 임계성을 구현하는 이론적 경로를 제시합니다. 또한 쿼튼-링 변조기(QRM)를 사용하여 이러한 임계 상태로의 접근을 제어할 수 있음을 입증했습니다.",
+            "significance": "이 연구는 양자 회로 내에서 입자 간 상호작용과 쌍 전이를 정밀하게 조절하여 BKT 물리학을 실험적으로 탐구할 수 있는 새로운 아키텍처를 제공합니다. 이는 복잡한 양자 다체 시스템의 상전이를 초전도 회로 내에서 제어 가능한 변수로 시뮬레이션할 수 있다는 의의가 있습니다.",
+            "methods": "하위 폴라리톤 매니폴드로의 투영 모델을 구축하고, 점유 의존적 호핑과 2-폴라리톤 전이를 포함하는 유효 해밀토니안을 유도했습니다. 정확한 대각화(ED)법을 사용하여 유한 크기 시스템에서의 구조 인자, 전하 간극, 강성(stiffness)의 변화를 계산하고, 이를 통해 임계 경계의 이동을 검증했습니다.",
+            "conclusions": "유효 모델은 단위 충진율에서 루팅어 파라미터 K=2인 사인-고든 이론으로 기술되며, QRM 상호작용 강도가 증가함에 따라 전하 간극을 형성하는 절연체 상으로의 전이가 유도됨을 확인했습니다. 수치적 결과는 QRM을 통해 쌍 교환 프로세스를 조절함으로써 유한 크기에서의 의사 임계 경계를 체계적으로 이동시킬 수 있음을 보여줍니다.",
+            "limitations": "유한한 크기의 시스템 데이터를 사용하여 열역학적 극한에서의 상전이를 명확히 입증하는 데 한계가 있으며, 미시적 모델과 투영 모델 간의 절대적인 임계 결합 상숫값에 차이가 존재합니다. 또한 시뮬레이션된 시스템 크기 범위 내에서는 BKT 다중항 할당을 완전히 검증하기 어렵다는 한계가 있습니다.",
+            "evidence_url": "https://arxiv.org/html/2612.13421"
+          }
+        },
+        {
+          "title": "Silicon dioxide-based Josephson junctions in superconducting qubits",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: Princeton University, Department of Electrical and Computer Engineering, Princeton, NJ 08544, USA; Affiliation: Princeton Quantum Initiative, Princeton University, Princeton, New Jersey 08540, USA; Affiliation: Princeton University, Princeton Materials Institute, Princeton, NJ 08544, USA; Affiliation: Princeton University, Department of Chemistry, Princeton, NJ 08544, USA",
+          "published_date": "2026-12-07",
+          "source_url": "https://arxiv.org/abs/2612.10230v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 기존 알루미늄 산화물 기반 조셉슨 접합부의 두 준위 시스템(TLS) 문제를 해결하기 위해 이산화규소(SiO2)를 대체 유전체로 활용한 초전도 큐비트를 제안합니다. 탄탈륨 커패시터와 알루미늄/이산화규소 접합부를 결합하여 큐비트 성능 개선을 시도했습니다.",
+            "significance": "알루미늄 산화물 대비 30배 낮은 유전 손실을 가진 이산화규소를 사용함으로써, 대규모 초전도 양자 프로세서의 확장성을 저해하는 주된 원인인 TLS 노이즈를 억제할 수 있는 가능성을 제시합니다.",
+            "methods": "고순도 실리콘 웨이퍼에 탄탈륨을 증착하고, 정밀한 세척 및 에칭 공정을 거쳐 회로를 제작했습니다. 조셉슨 접합부 형성을 위해 전자빔 리소그래피와 이중 각도 증착 공정을 적용하였으며, 공정 전반에 걸쳐 잔류물 제거와 표면 처리를 최적화했습니다.",
+            "conclusions": "제안된 방식으로 제작된 트랜스몬 큐비트는 밀리초 수준의 수명과 일관성 시간을 달성하였습니다. 이는 이산화규소 기반 유전체가 고성능 큐비트 구현을 위한 실질적인 대안이 될 수 있음을 보여줍니다.",
+            "limitations": "제공된 정보에는 실험의 최종 결과 데이터가 구체적으로 명시되어 있지 않아, 제안된 공법의 장기적 안정성이나 다양한 동작 주파수 대역에서의 TLS 억제 성능에 대한 종합적인 데이터 확인은 불가합니다.",
+            "evidence_url": "https://arxiv.org/html/2612.10230"
+          }
+        },
+        {
+          "title": "Microwave Drive and Flux Bias of Superconducting Qubits with a Single Line per Qubit",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: Department of Physics, ETH Zurich, CH-8093 Zurich, Switzerland; Affiliation: Quantum Center, ETH Zurich, CH-8093 Zurich, Switzerland; Affiliation: ETH Zurich - PSI Quantum Computing Hub, Paul Scherrer Institute, CH-5232 Villigen, Switzerland",
+          "published_date": "2026-12-08",
+          "source_url": "https://arxiv.org/abs/2612.13470v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 초전도 양자 프로세서의 확장성을 제한하는 제어 라인 수를 줄이기 위해 단일 라인을 통해 마이크로파 구동 신호와 자속 바이어스 전류를 동시에 전송하는 기술을 제안하였다. 나선형 인덕터와 온칩 저역 통과 필터를 결합하여 단일 라인으로도 큐비트의 완전한 주파수 튜닝과 제어가 가능함을 입증하였다.",
+            "significance": "기존의 자속 가변형 트랜스몬 큐비트가 요구하던 2개의 제어 라인을 1개로 통합함으로써, 극저온 냉동기 내부의 공간 제약과 열 부하 문제를 획기적으로 개선하였다. 이는 3D 집적 회로 기반 양자 프로세서의 고밀도 설계 및 확장성 확보에 중요한 기여를 할 것으로 기대된다.",
+            "methods": "희석 냉동기 내부에 큐비트를 설치하고, 상온에서 바이어스-T와 디플렉서를 통해 마이크로파 신호와 기저대역 전류를 결합하여 단일 라인으로 전송하였다. 큐비트 보호를 위해 나선형 인덕터를 온칩 저역 통과 필터에 통합하여 큐비트 구동 주파수를 필터의 저지 대역에서 동작하도록 설계하고 검증하였다.",
+            "conclusions": "제안된 방식은 큐비트의 완전한 주파수 제어를 가능하게 하며, 단일 라인을 사용함에도 불구하고 기존의 이중 라인 구조와 대등한 수준인 $6\\times10^{-4}$의 단일 큐비트 게이트 오류와 유사한 결맞음 및 자속 잡음 성능을 달성하였다. 또한, DC 자속 크로스토크를 $3\\times10$ 이하로 감소시키는 효과를 확인하였다.",
+            "limitations": "제공된 원문에는 본 기술이 대규모 다중 큐비트 어레이에서 발생할 수 있는 복잡한 주파수 간섭이나 라인 공유 시의 신호 왜곡에 대한 상세 분석은 포함되어 있지 않다. 또한, 제안된 필터 구조의 최적화가 다양한 환경에서도 일관된 성능을 보장할지에 대해서는 추가적인 검증이 필요할 것으로 보인다.",
+            "evidence_url": "https://arxiv.org/html/2612.13470"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hardware-atomic",
+      "label": "Neutral atoms & trapped ions",
+      "items": [
+        {
+          "title": "Modeling fast three-dimensional tweezer transport of neutral atoms with Hagedorn wave packets",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: Harmoniqs, Brooklyn, New York, USA",
+          "published_date": "2026-12-09",
+          "source_url": "https://arxiv.org/abs/2612.15365v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 중성 원자 프로세서에서 3차원 광학 집게(optical tweezer)를 이용한 고속 원자 이동 시 발생하는 원자 손실과 가열 문제를 해결하기 위해 헤거도른(Hagedorn) 파동 패킷을 활용한 모델링 기법을 제안합니다. 기존의 조화 진동자 모델이나 1차원 근사가 해결하지 못하는 비조화 포텐셜 효과와 렌즈 효과로 인한 원자 운동을 효율적으로 계산합니다.",
+            "significance": "중성 원자 양자 컴퓨팅에서 이동(transport) 단계는 논리 게이트 오류의 주원인이며, 본 연구는 이를 정밀하게 모델링함으로써 더 빠르고 결함이 적은 제어 알고리즘을 설계할 수 있는 이론적 토대를 마련했습니다. 특히 복잡한 격자 시뮬레이션 없이도 헤거도른 기저를 통해 효율적으로 고충실도(fidelity) 제어가 가능함을 보였습니다.",
+            "methods": "시간 의존적 슈뢰딩거 방정식을 헤거도른 파동 패킷 기저로 전개하여 해결하였으며, 가우시안 기저가 원자의 움직임과 호흡을 따라가도록 설계했습니다. 모델의 정확성은 프레임 PDE(Frame PDE) 기반의 격자 시뮬레이션(Strang splitting FFT grid)과 비교 검증하였으며, $10^{-4}$ 이하의 비충실도(infidelity)를 달성하였습니다.",
+            "conclusions": "헤거도른 모델은 약 200개의 기저 함수만으로도 3차원 이동 시 발생하는 원자의 복잡한 동역학을 충분히 해상(resolve)할 수 있음을 확인했습니다. 이를 통해 설계된 제어값들은 실제 물리적 포텐셜의 비조화성을 효과적으로 극복하며, 고속 이동 환경에서도 원자 손실을 최소화할 수 있는 설계 가능성을 입증했습니다.",
+            "limitations": "본 연구는 특정 가우시안 빔 프로파일에 근거한 모델링을 수행하였으며, 모든 가능한 물리적 환경을 일반화하지는 않았습니다. 또한 제시된 설계가 절대적인 최적값임을 주장하지 않으며, 특정 임계값 이상의 속도나 환경 변화에 대한 모델의 확장성 및 한계는 향후 추가 검증이 필요합니다.",
+            "evidence_url": "https://arxiv.org/html/2612.15365"
+          }
+        },
+        {
+          "title": "Logical IQP circuits with in-place entangling gates on a neutral atom quantum processor",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: Infleqtion, Boulder, CO 80301, USA; Affiliation: Infleqtion, Chicago, IL 60606, USA; Affiliation: Global Technology Applied Research, JPMorganChase, New York, NY 10001, USA; Affiliation: Infleqtion, Kidlington, Oxfordshire OX5 1GN, UK; Affiliation: Infleqtion, Madison, WI 53703, USA; Affiliation: Infleqtion, Melbourne, VIC 3053, Australia; Affiliation: Quantitative Trading & Research, JPMorganChase, New York, NY 10017, USA",
+          "published_date": "2026-12-09",
+          "source_url": "https://arxiv.org/abs/2612.14493v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 Infleqtion의 중성 원자 양자 프로세서에서 80개의 물리적 큐비트로 30개의 논리적 큐비트를 인코딩하여 IQP 회로 샘플링을 구현하였습니다. 특히 물리적 큐비트 이동을 최소화하는 현장(in-place) 얽힘 게이트와 중기 회로 재배치 방식을 사용하여 30 논리 큐비트 규모의 얽힌 하이퍼그래프 상태를 성공적으로 시연했습니다.",
+            "significance": "본 연구는 중성 원자 기반 양자 컴퓨팅에서 오버헤드를 제어하면서도 복잡한 논리 회로를 실행할 수 있는 효율적인 하드웨어 아키텍처를 제시합니다. 특히 재구성 가능한 배열과 현장 얽힘 게이트를 통해 복잡한 게이트 연결성을 구현함으로써 대규모 논리 큐비트 활용의 실용성을 증명하였습니다.",
+            "methods": "연구진은 공간 광변조기(SLM)로 생성된 광학 집게 배열에 기반한 중성 원자 시스템을 사용하였으며, 오류 탐지 및 사후 선택(postselection)을 적용하여 결과의 충실도를 개선했습니다. 회로 실행 도중 이동식 광학 집게를 사용하여 원자를 재배치함으로써 물리적 연결성을 확보하였으며, 20.5%의 정규화된 선형 교차 엔트로피 벤치마킹(XEB) 충실도를 기록했습니다.",
+            "conclusions": "사후 선택 기법을 적용한 결과, 회로의 이상적인 출력 지원 영역에 포함되는 샘플 비중을 2,262배 향상시키는 성과를 거두었습니다. 단일 소거 복구(single-erasure recovery)를 통해 데이터 세트 내 유효 샘플 수를 12배 증가시켰으며, 이는 시스템의 오류 탐지 기능과 출력 충실도 사이의 트레이드오프 관계를 실증적으로 보여줍니다.",
+            "limitations": "본 연구는 사후 선택과 오류 복구 과정에서 상당한 샷(shot) 오버헤드가 발생하여 전체적인 데이터 수집 효율이 제한적입니다. 또한 실험에 사용된 게이트의 충실도와 재구성 과정에서의 물리적 이동 제약은 시스템 규모가 더욱 커질 경우 추가적인 성능 저하 요인으로 작용할 가능성이 있습니다.",
+            "evidence_url": "https://arxiv.org/html/2612.14493"
+          }
+        },
+        {
+          "title": "Heuristic Quantum Advantage from the Butterfly Effect: OTOCs of Charge-Conserving Circuits on a Trapped-Ion Processor",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: BlueQubit, San Francisco, CA 94105, USA; Affiliation: RIKEN Center for Computational Science (R-CCS), Hyogo 650-0047, Japan",
+          "published_date": "2026-12-07",
+          "source_url": "https://arxiv.org/abs/2612.10163v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 U(1) 전하 보존 법칙을 따르는 양자 회로에서 시간 비정렬 상관함수(OTOC)의 붕괴 현상을 해결하고, 이를 통해 효율적인 양자 우위 입증 프로토콜을 제시합니다. 연구진은 Quantinuum의 98큐비트 트랩 이온 프로세서(Helios)를 사용하여 하드웨어상에서 실제 OTOC 측정값을 획득했습니다.",
+            "significance": "기존의 비보존 회로에서는 양자 우위 입증을 위한 OTOC 신호가 회로 깊이가 깊어짐에 따라 급격히 붕괴하는 한계가 있었습니다. 전하 보존 법칙을 도입함으로써 신호 감쇠를 억제하여 기존 대비 1,000배 향상된 샷 효율성을 확보하고, 현존하는 고전적 시뮬레이션 방식으로는 도달 불가능한 영역에서 양자 우위를 검증하였습니다.",
+            "methods": "전하 보존형 랜덤 회로의 각 섹터별 OTOC를 Haar 평균을 통해 닫힌 형식(closed-form)으로 도출하였고, 64큐비트 규모의 Helios 장비에서 실험을 수행했습니다. 고전적 검증을 위해 텐서 네트워크 수축(exact tensor-network contraction), Pauli 경로 시뮬레이션, 베이지안 통계 외삽법 등 세 가지 주요 기법을 사용하여 하드웨어 측정값과 비교 분석했습니다.",
+            "conclusions": "하드웨어에서 측정한 OTOC 값은 최첨단 고전 시뮬레이션 기법이 도달할 수 있는 신뢰 구간 외부에 존재함을 확인하였습니다. 이는 전하 보존 법칙이 적용된 회로에서 양자 우위를 휴리스틱하게 증명한 결과로, 블랙홀 정보 스크램블링이나 응집물질 물리 연구 등 다양한 분야에 응용 가능한 기반을 마련했습니다.",
+            "limitations": "본 연구의 양자 우위 입증은 복잡도 이론에 기반한 절대적 증명이 아닌, 테스트된 특정 고전적 시뮬레이션 방식의 실패에 근거한 휴리스틱한 결과입니다. 또한 훈련된 베이지안 모델은 시스템 규모가 커짐에 따라 예측 정확도가 낮아지는 한계를 보이며, 특정 회로 구성에 대한 의존성으로 인해 모든 사례에 대한 보편적인 확장은 추가적인 검증이 필요합니다.",
+            "evidence_url": "https://arxiv.org/html/2612.10163"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hardware-silicon-spin",
+      "label": "Silicon spin qubits",
+      "items": [
+        {
+          "title": "Analysis and control of valley state initialization error in silicon spin qubits",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: NextQuantum Center, Department of Physics and Astronomy, and Institute of Applied Physics, Seoul National University, Seoul 08826, Korea; Affiliation: Department of Physics and Astronomy, University of Rochester, Rochester, NY, 14627, USA; Affiliation: University of Rochester Center for Coherence and Quantum Science, Rochester, NY, 14627, USA; Affiliation: QuTech and Kavli Institute of Nanoscience, Delft University of Technology, PO Box 5046, 2600 GA Delft, The Netherlands",
+          "published_date": "2026-12-07",
+          "source_url": "https://arxiv.org/abs/2612.10990v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 실리콘 스핀 큐비트 시스템에서 파울리 스핀 봉쇄(PSB) 초기화 과정 중 발생하는 계곡(valley) 상태 초기화 오류인 '계곡 누설(valley leakage)' 현상을 분석했습니다. 실험적으로 관찰된 램프 시간 및 큐비트-센서 거리 의존성을 설명하기 위해 다계곡 개방형 시스템 모델을 구축하여 그 메커니즘을 규명했습니다.",
+            "significance": "본 연구는 실리콘 양자점 내 계곡 자유도가 초기화 충실도에 미치는 영향을 규명함으로써, 스핀 큐비트의 제어 오류를 이해하고 최적화하는 데 중요한 통찰을 제공합니다. 특히 센서에 의한 외부 섭동이 계곡 상태 전이에 미치는 영향을 모델링하여, 큐비트 환경 노이즈 제어의 중요성을 강조했습니다.",
+            "methods": "5상태 단일항(singlet) 모델을 기반으로 코히어런트 동역학, 유한 온도에서의 포논 전이, 센서 유도 국소 계곡 결합 섭동을 포함하는 수치 해석을 수행했습니다. 위상 전용 터널링 근사를 통해 계곡 위상차에 따른 램프 시간 응답 변화를 시뮬레이션하고, 이를 주파수 분해 라비(Rabi) 측정 데이터와 비교 검증했습니다.",
+            "conclusions": "연구 결과, 계곡 누설 인구는 상대적인 계곡 위상 및 큐비트-센서 거리에 따라 비단조적으로 변화하며, 센서의 동작 지점이 계곡 상태 초기화에 직접적인 영향을 미침을 확인했습니다. 모델은 실험에서 관찰된 램프 시간 응답의 다양한 경향성을 계곡 위상 분배와 센서 유도 섭동의 복합적 작용으로 성공적으로 설명하였습니다.",
+            "limitations": "본 모델은 위상 전용 터널링 근사를 가정하고 있으며, 독립적인 계곡 간 터널링 항을 생략하여 구체적인 미세 물리 파라미터 추출에는 한계가 있습니다. 또한 단일항 섹터 근사를 사용하고 있어 전체 초기화 불충실도를 포괄하지 않으며, 각 실험 조건에 대응하는 정확한 계곡 위상을 독립적으로 확정하기 어렵다는 점이 있습니다.",
+            "evidence_url": "https://arxiv.org/html/2612.10990"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hardware-photonic",
+      "label": "Photonic qubits",
+      "items": [
+        {
+          "title": "Erasing Photon-Number Correlations through Hong-Ou-Mandel Interference",
+          "source": [
+            "Quantum"
+          ],
+          "published_date": "2026-12-10",
+          "source_url": "https://quantum-journal.org/papers/q-2026-12-10-2302",
+          "type": "journal",
+          "analysis": {
+            "evidence": "abstract",
+            "summary": "본 연구는 매개변수 하향 변환(PDC) 광원이 빔 스플리터에서 간섭할 때 발생하는 양자 상태를 하이브리드 관점에서 분석했습니다. 광자 수 분해 검출을 통해 간섭계 출력 포트의 상관관계를 조사하고, 이를 바탕으로 출력 상태의 가분성(separability)을 평가했습니다.",
+            "significance": "이산 변수와 연속 변수 접근법 사이의 기술적 차이를 명확히 하고, 광자 수 상관관계 측정이 하이브리드 양자 응용 분야에서 압착 광원(squeezed light)을 특성화하는 데 유용한 도구임을 입증했습니다. 특히 가우시안 보손 샘플링과 같은 응용에서 광원 특성 분석의 효율성을 높일 수 있습니다.",
+            "methods": "제공된 초록 정보만으로는 상세한 실험 설정이나 수학적 검증 방법론을 확인할 수 없습니다. 하이브리드 접근법을 도입하여 PDC 입력 상태와 광자 수 분해 검출을 사용했다는 점만 명시되어 있습니다.",
+            "conclusions": "간섭 결과물이 광자 수 관점에서 가분성(separable)을 가짐을 보였습니다. 광자 수 상관관계 측정이 압착 광원의 특성을 평가하는 데 있어 효과적인 지표임을 결론 내렸습니다.",
+            "limitations": "제공된 정보는 논문의 초록으로 제한되어 있습니다. 따라서 연구에 사용된 구체적인 측정 방식, 검증 절차, 그리고 결과의 정량적 수치에 대해서는 확인이 불가능합니다."
+          }
+        },
+        {
+          "title": "Engineering Determinism in Quantum Zeno Photonic Gates",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: Department of Physics, Stevens Institute of Technology, Hoboken, New Jersey 07030, USA",
+          "published_date": "2026-12-07",
+          "source_url": "https://arxiv.org/abs/2612.10262v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 양자 제노 효과(Quantum Zeno blockade) 기반의 $\\chi^{(2)}$ 마이크로 공진기 제어 위상 게이트에서, 입력 광자의 펄스 파형 및 시간적 매개변수가 게이트 성능에 미치는 민감도 문제를 설계 문제로 전환하였다. 저자들은 기계학습 모델을 사용하여 결정론적 게이트를 구현할 수 있는 최적의 펄스 프로파일을 찾는 알고리즘을 제안하였다.",
+            "significance": "기존 제노 게이트는 입력 신호의 미세한 시간적 불일치로 인해 시간 모드 얽힘이 발생하여 결정론적 작동이 어려웠다. 본 연구는 능동 학습 기반 설계 알고리즘을 통해 게이트 성능을 최적화하는 체계적인 프레임워크를 제공하여, 후처리(post-selection) 없는 확장 가능한 양자 컴퓨팅 구현 가능성을 높였다.",
+            "methods": "기계학습 대리 모델(random forests 및 gradient-boosted models 앙상블)을 활용하여 다차원 파라미터 공간을 효율적으로 탐색하고, 능동 학습(active learning)을 통해 성능이 우수한 영역을 집중적으로 학습하였다. 초기 랜덤 샘플링 이후 exploit, explore, random 세 가지 전략을 혼합한 라운드를 통해 약 10,000개의 고유 구성을 확보하여 정확도를 검증하였다.",
+            "conclusions": "지수적으로 상승하는 펄스 파형이 공진기 내 광자 점유율을 극대화하여 가장 높은 게이트 충실도를 보임을 확인하였다. 특정 펄스 폭과 지연 시간의 조합에서 결정론적 게이트 성능을 달성했으며, 설계된 최적의 펄스 프로파일이 공진기 특성에 최적으로 부합함을 입증하였다.",
+            "limitations": "제시된 모델은 후보군을 좁히는 데 효과적이나, 최적 구성 내부의 미세한 순위 결정에는 한계가 있어 최종 평가를 위해 정확한 수치 시뮬레이터가 필수적이다. 또한 훈련 데이터 수가 증가함에 따라 성능 향상 폭이 감소하는 데이터 효율성 문제와 시뮬레이션 격자 크기에 따른 계산 비용 제약이 존재한다.",
+            "evidence_url": "https://arxiv.org/html/2612.10262"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cryogenic-cmos",
+      "label": "Cryogenic CMOS",
+      "items": []
+    },
+    {
+      "id": "qec-and-control",
+      "label": "QEC & control",
+      "items": [
+        {
+          "title": "Improving Weighted Union-Find Decoding Toward MWPM for Near-Term Surface-Code Quantum Computing",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: Quantum Security Research Group (QSRG); Affiliation: Society for Electronic Transactions and Security (SETS), Chennai, India",
+          "published_date": "2026-12-07",
+          "source_url": "https://arxiv.org/abs/2612.11609v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 표면 코드 양자 오류 정정에서 기존 Weighted Union-Find(WUF) 디코더의 논리적 오류율(LER) 격차 문제를 해결하기 위해 두 가지 개선된 디코더를 제안했습니다. 경계 접합 모호성 및 과도한 국소성 문제를 식별하고, 이를 완화하기 위한 트리 구조 수정 및 이중 경로 선택 알고리즘을 개발했습니다.",
+            "significance": "MWPM(Minimum-Weight Perfect Matching) 대비 WUF의 하드웨어 친화적 장점을 유지하면서도, 그동안 지적된 오류 수정 성능 격차를 체계적으로 줄였습니다. 특히 실시간 오류 정정이 필요한 실제 환경에서 디코딩 정확도와 복잡도 간의 균형을 효과적으로 개선하였습니다.",
+            "methods": "Stim 기반의 회전 표면 코드 회로를 활용하여 $d=3$부터 $d=13$까지의 거리에서 Monte Carlo 시뮬레이션을 수행했습니다. 제안된 디코더($D_1, D_2$)는 각각 최소 가중치 트리 구성 방식 개선과 이중 경로 선택 로직을 적용하여 기존 WUF의 한계를 검증했습니다.",
+            "conclusions": "실험 결과, $D_2$ 디코더는 깊은 임계값 이하 영역에서 MWPM 격차를 유의미하게 좁혔으며, 무조건적인 확장에서 발생하는 과도한 병합 현상(Bliss Point 딜레마)을 효과적으로 방지했습니다. 또한, $D_2$는 전체적인 임계값 성능을 유지하면서도 향상된 오류 정정 능력을 입증했습니다.",
+            "limitations": "본 연구는 특정 규모의 표면 코드 시뮬레이션 환경에 기반하며, 실제 FPGA/ASIC에서의 하드웨어 구현 최적화보다는 알고리즘의 정확도와 이론적 성능 평가에 집중되어 있습니다. 또한, 사용된 확장 파라미터는 노이즈 모델의 종류에 따라 그 효과가 다르게 나타날 수 있습니다.",
+            "evidence_url": "https://arxiv.org/html/2612.11609"
+          }
+        },
+        {
+          "title": "Scalable testing of quantum error correction",
+          "source": [
+            "Quantum"
+          ],
+          "affiliations": "Affiliation: University of California, Los Angeles",
+          "published_date": "2026-12-09",
+          "source_url": "https://quantum-journal.org/papers/q-2026-12-09-2292",
+          "type": "journal",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 양자 오류 정정(QEC) 벤치마킹을 위한 확장 가능한 테스트 도구인 ScaLER를 제안합니다. 기존의 몬테카를로 샘플링 기법이 고차원 코드에서 겪는 희귀 논리 오류 추정의 비효율성을 해결하기 위해, 층화된 오류 주입과 외삽법(extrapolation)을 결합한 새로운 접근 방식을 제시하였습니다.",
+            "significance": "기존 방식인 Stim 기반의 몬테카를로 샘플링이 도달하지 못하는 높은 코드 거리(distance 17 이상)에서의 논리적 오류율을 신뢰성 있게 추정할 수 있습니다. 특히 양자 임계값을 명시적으로 고려한 S-커브 모델을 통해 기존 IBM 모델보다 높은 정확도로 오류율을 예측하며 QEC 성능 평가의 효율성을 크게 향상했습니다.",
+            "methods": "C++로 구현된 QEPG(양자 오류 전파 그래프)를 통해 오류 전파를 시뮬레이션하고, Python 환경에서 NumPy 및 SciPy를 활용해 Y-커브 모델 피팅을 수행했습니다. Surface code, Toric code 및 QLDPC 코드를 대상으로 2시간의 실험 시간 제한 내에서 일반적인 몬테카를로 방식과 성능을 비교 검증하였습니다.",
+            "conclusions": "ScaLER는 물리적 오류율 0.0005 환경에서 거리 17까지 논리적 오류율을 효과적으로 추정하며, 이는 일반적인 샘플링 방식이 거리 13에서 오류를 관측하지 못한 것과 대조적인 성과입니다. 실험 결과, 제안된 S-커브 모델이 fault-tolerance 임계값을 명시적으로 포함함으로써 모델의 정확도를 유의미하게 높임을 확인했습니다.",
+            "limitations": "개별적인 논리 오류율 추정치는 기존 몬테카를로 방식과 최대 60%까지 차이가 발생할 수 있으며, 이는 확률적 추정 방식의 본질적인 특성입니다. 또한 S-커브 모델의 하이퍼파라미터 설정에 따라 결과의 정확도가 달라질 수 있어, 최적의 파라미터 선택이 추정 신뢰도에 중요한 영향을 미칩니다.",
+            "evidence_url": "https://arxiv.org/html/2602.04921"
+          }
+        },
+        {
+          "title": "Analytical and Compressed Simulation of Noisy Stabilizer Circuits",
+          "source": [
+            "Quantum"
+          ],
+          "affiliations": "Affiliation: Institut für Theoretische Physik, Universität Innsbruck, Technikerstraße 21a, 6020 Innsbruck, Austria",
+          "published_date": "2026-12-09",
+          "source_url": "https://quantum-journal.org/papers/q-2026-12-09-2298",
+          "type": "journal",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 노이즈가 있는 스태빌라이저 회로를 효율적으로 시뮬레이션하기 위한 분석적 기법과 회로 압축 프레임워크를 개발했습니다. 밀도 행렬을 직접 구성하지 않고도 파울리 기대값을 정확하게 계산하며, 샘플링 비용을 줄이는 새로운 회로 표현 방식을 제안합니다.",
+            "significance": "기존의 확률적 시뮬레이션 방식과 달리 통계적 오차 없이 노이즈 매개변수를 직접 탐색할 수 있어 엔트로피 측정이나 양자 오류 수정 프로토콜 분석에 유리합니다. 스태빌라이저 형식론을 확장하여 범용적인 노이즈 채널 및 비대각적 요소까지 폭넓게 다룰 수 있는 통합적 틀을 제공합니다.",
+            "methods": "회로를 결정론적 측정 이전과 이후로 분할하고, 스태빌라이저 참조 상태와 변환된 노이즈 연산자를 결합하여 회로를 효율적으로 업데이트합니다. 가우스 소거법을 이용해 랜덤 측정을 스태빌라이저 상태로 흡수하는 조건을 유도했으며, 결정론적 측정 연산자가 노이즈 채널과 가환하지 않을 경우 이를 명시적으로 유지하는 구조를 채택했습니다.",
+            "conclusions": "클리포드 게이트와 파울리 노이즈로 구성된 회로에서 파울리 기대값에 대한 폐쇄형(closed-form) 식을 도출하여 정확한 분석을 가능하게 했습니다. 또한 회로 압축 기법을 통해 일반적인 노이즈 회로의 약 시뮬레이션(weak simulation) 효율성을 높였으며, 결정론적 측정과 비대각 채널로의 확장을 통해 방법론의 적용 범위를 넓혔습니다.",
+            "limitations": "결정론적 측정은 분기 구조를 유도하여 측정 횟수가 증가함에 따라 계산 비용이 지수적으로 증가하는 한계가 있습니다. 따라서 본 방법론은 결정론적 연산이 희소한 환경에서 가장 효율적이며, 이를 초과하는 복잡한 회로에서는 근사나 샘플링 방식의 보완이 필요합니다.",
+            "evidence_url": "https://arxiv.org/html/2604.22588"
+          }
+        }
+      ]
+    },
+    {
+      "id": "algorithms-and-software",
+      "label": "Algorithms & software",
+      "items": [
+        {
+          "title": "Variational Quantum Algorithms for Fluid Dynamic Problems with Unstructured Dense Operators and Efficient Upwind Schemes",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: Institute for Fluid Dynamics and Ship Theory, Hamburg University of Technology , Hamburg D-21073, Germany.; Affiliation: PlanQC GmbH, D-85748 Garching bei München, Germany",
+          "published_date": "2026-12-08",
+          "source_url": "https://arxiv.org/abs/2612.13489v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "이 연구는 전산유체역학(CFD)의 선형 및 비선형 문제를 해결하기 위한 변분 양자 알고리즘(VQA) 프레임워크를 제안합니다. NACA 0012 에어포일의 잠재 유동 해석과 버거스 방정식의 비선형 확산 문제를 통해 해당 알고리즘의 유효성을 입증했습니다.",
+            "significance": "비유니타리 연산자를 단일 앤실라 큐비트 블록 인코딩으로 구현하여 사후 선택이나 중간 회로 측정 없이 효율적인 연산을 가능하게 했습니다. 또한 업윈드 편향 기법을 VQA에 통합하여 대류 지배 유동에서 발생하는 스퓨리어스 진동을 효과적으로 억제합니다.",
+            "methods": "연산자 학습 기술을 사용하여 고밀도 비유니타리 행렬을 회로로 변환하고, 하다마드 테스트 기반의 최소자승 잔차 최소화 문제를 해결했습니다. 유동 방향 추적을 위해 전체 상태 토모그래피 대신 특정 위치의 선택적 측정을 활용한 전면 추적 전략을 도입했습니다.",
+            "conclusions": "제안된 VQA는 고전적인 LU 분해 기반 해석이나 유한 차분법 결과와 오차율 10^-3 수준의 우수한 일치를 보였습니다. 특히 업윈드 기법을 적용하여 대류 지배 환경에서도 안정적인 수치해를 산출함을 확인했습니다.",
+            "limitations": "초기 영점 교차 위치를 알고 있어야 하며 CFL 수가 1보다 작아야 한다는 제약이 있습니다. 또한 진폭 인코딩의 특성상 공간 분해능이 높아질수록 필요한 샷 수가 증가하며, 향후 실제 하드웨어 노이즈에 대한 추가적인 검증이 필요합니다.",
+            "evidence_url": "https://arxiv.org/html/2612.13489"
+          }
+        },
+        {
+          "title": "A workhorse of quantum computing gets a long-overdue makeover",
+          "source": [
+            "Science"
+          ],
+          "published_date": "2026-12-10",
+          "source_url": "https://www.science.org/doi/abs/10.1126/science.aeo8977",
+          "type": "journal",
+          "analysis": {
+            "evidence": "abstract",
+            "summary": "본 기사는 양자 컴퓨팅 분야의 핵심 기술인 트랜스몬 큐비트의 설계 개선과 이를 통한 성능 향상 가능성을 다루고 있습니다. 기존 방식의 한계를 극복하기 위한 최신 연구 동향을 요약하여 전달합니다.",
+            "significance": "양자 하드웨어의 확장성과 오류 수정 효율성을 결정짓는 큐비트 구조의 개선은 대규모 양자 컴퓨터 실현을 위한 필수적 과제입니다. 이번 논의는 범용 양자 컴퓨터로 나아가는 과정에서 하드웨어 설계의 혁신적 전환점을 시사합니다.",
+            "methods": "제공된 정보는 학술지 Science의 초록 범위에 국한되어 있어 구체적인 연구 방법과 검증 절차에 대한 상세 정보는 확인이 불가능합니다.",
+            "conclusions": "제공된 초록 정보만으로는 본 연구가 도출한 구체적인 결과와 최종 결론을 기술할 수 없습니다.",
+            "limitations": "제시된 자료가 초록 형태의 요약문이므로 연구의 실험적 한계, 데이터의 범위, 구체적인 기술적 제약 사항에 대해서는 명확한 판단이 어렵습니다."
+          }
+        },
+        {
+          "title": "Quantum Simulation of Non-Markovian Open Quantum Dynamics",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: School of Science and Engineering, The Chinese University of Hong Kong, Shenzhen, Shenzhen 518172, China; Affiliation: Shenzhen International Quantum Academy, Shenzhen 518048, China; Affiliation: Center on Frontiers of Computing Studies, Peking University, Beijing 100871, China",
+          "published_date": "2026-12-09",
+          "source_url": "https://arxiv.org/abs/2612.14303v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 비마르코프적(non-Markovian) 개방 양자 계의 동역학을 시뮬레이션하기 위한 게이트 기반 양자 알고리즘을 제안합니다. 결합된 린드블라드 의사 모드(coupled-Lindblad pseudomodes)와 충돌 모델을 결합하여, 큐비트 자원 증가 없이 시뮬레이션 시간 동안 앤실라 큐비트를 재설정하고 재사용할 수 있는 프레임워크를 개발했습니다.",
+            "significance": "본 연구는 양자 하드웨어에서 환경의 영향을 효율적으로 모사할 수 있는 정량적 분석 틀을 제공합니다. 특히 보존 모드의 유한 차원 인코딩으로 인한 절단 오차(truncation error)가 알고리즘 오차보다 클 수 있음을 규명하여, 비마르코프적 양자 시뮬레이션의 정확도를 개선하는 설계 원칙을 제시했습니다.",
+            "methods": "최대 6개의 의사 모드를 갖는 스핀-보존 모델을 대상으로 시뮬레이션 파이프라인을 검증했습니다. SDP(반정부호 계획법)를 통해 결합된 린드블라드 표현을 구현하였으며, 트로터 분해(Trotter decomposition)와 앤실라 재설정 기반의 충돌 모델을 사용하여 오차 원인을 독립적으로 분리하고 정량화했습니다.",
+            "conclusions": "보존 모드의 인코딩을 모드당 1개에서 2개 큐비트로 증가시킬 때 절단 오차가 수 자릿수 이상 감소하여 수렴 영역에서 $10^{-4}$ 미만으로 떨어짐을 확인했습니다. 또한 충돌 모델 임베딩 방식이 자원 효율성 측면에서 성능과 정확도 간의 최적의 균형을 제공함을 입증했습니다.",
+            "limitations": "본 연구는 가우시안 환경(Gaussian bath) 및 영온도 조건에서의 스핀-보존 모델로 근거 범위가 제한됩니다. 보존 모드의 유한 차원 절단에 따른 오차는 여전히 존재하며, 제시된 수치 결과는 모델 내부의 일관성 확인에 초점을 맞추고 있어 실제 물리적 환경과의 편차를 완벽히 제거한 것은 아닙니다.",
+            "evidence_url": "https://arxiv.org/html/2612.14303"
+          }
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "News",
+      "items": [
+        {
+          "title": "Quantum Machines Releases Open-Source QUAM and QUAlibrate Framework to Automate Silicon Spin-Qubit Tune-Up and Calibration",
+          "source": [
+            "Quantum Computing Report"
+          ],
+          "published_date": "2026-12-10",
+          "source_url": "https://quantumcomputingreport.com/quantum-machines-releases-open-source-quam-and-qualibrate-framework-to-automate-silicon-spin-qubit-tune-up-and-calibration/",
+          "type": "news",
+          "analysis": null
+        },
+        {
+          "title": "ETH Zurich Spin-Off Qendra Develops Real-Time Control Hardware for Trapped-Ion and Neutral-Atom Quantum Systems",
+          "source": [
+            "Quantum Computing Report"
+          ],
+          "published_date": "2026-12-10",
+          "source_url": "https://quantumcomputingreport.com/eth-zurich-spin-off-qendra-develops-real-time-control-hardware-for-trapped-ion-and-neutral-atom-quantum-systems/",
+          "type": "news",
+          "analysis": null
+        },
+        {
+          "title": "Quantinuum Details Fault-Tolerance Scaling Benchmarks Comparing Helios Trapped-Ion Architecture Against Superconducting and Neutral-Atom Systems",
+          "source": [
+            "Quantum Computing Report"
+          ],
+          "published_date": "2026-12-09",
+          "source_url": "https://quantumcomputingreport.com/quantinuum-details-fault-tolerance-scaling-benchmarks-comparing-helios-trapped-ion-architecture-against-superconducting-and-neutral-atom-systems/",
+          "type": "news",
+          "analysis": null
+        },
+        {
+          "title": "QuEra Computing Joins Wellcome Leap’s $40 Million Quantum for Bio 2.0 Program to Align Drug Metabolism Algorithms With Fault-Tolerant Neutral-Atom Hardware",
+          "source": [
+            "Quantum Computing Report"
+          ],
+          "published_date": "2026-12-09",
+          "source_url": "https://quantumcomputingreport.com/quera-computing-joins-wellcome-leaps-40-million-quantum-for-bio-2-0-program-to-align-drug-metabolism-algorithms-with-fault-tolerant-neutral-atom-hardware/",
+          "type": "news",
+          "analysis": null
+        },
+        {
+          "title": "Quantum Machines Launches Quanta Agentic AI System for Autonomous Quantum Processor Bring-Up and Calibration",
+          "source": [
+            "Quantum Computing Report"
+          ],
+          "published_date": "2026-12-10",
+          "source_url": "https://quantumcomputingreport.com/quantum-machines-launches-quanta-agentic-ai-system-for-autonomous-quantum-processor-bring-up-and-calibration/",
+          "type": "news",
+          "analysis": null
+        },
+        {
+          "title": "Atom Computing Raises $355 Million Series D at $5.9 Billion Valuation to Scale Fault-Tolerant Quantum System Manufacturing",
+          "source": [
+            "Quantum Computing Report"
+          ],
+          "published_date": "2026-12-09",
+          "source_url": "https://quantumcomputingreport.com/atom-computing-raises-355-million-series-d-at-5-9-billion-valuation-to-scale-fault-tolerant-quantum-system-manufacturing/",
+          "type": "news",
+          "analysis": null
+        },
+        {
+          "title": "ETH Zurich Researchers Compress 2D Quantum Dynamics Circuits Using Pauli Propagation, Achieving 10x Accuracy Gain on Quantinuum H1",
+          "source": [
+            "Quantum Computing Report"
+          ],
+          "published_date": "2026-12-10",
+          "source_url": "https://quantumcomputingreport.com/eth-zurich-researchers-compress-2d-quantum-dynamics-circuits-using-pauli-propagation-achieving-10x-accuracy-gain-on-quantinuum-h1/",
+          "type": "news",
+          "analysis": null
+        },
+        {
+          "title": "Quantum Computing Study Cuts Bitcoin Key-Recovery Estimate to 21 Seconds",
+          "source": [
+            "The Quantum Insider"
+          ],
+          "published_date": "2026-12-09",
+          "source_url": "https://thequantuminsider.com/2026/12/09/quantum-computing-study-cuts-bitcoin-key-recovery-estimate-to-21-seconds/",
+          "type": "news",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "Google Quantum AI와 KTH 왕립공과대학 연구진은 오류 수정이 가능한 양자컴퓨터 여러 대를 병렬로 운용할 경우 비트코인 개인키를 복구하는 데 약 21초가 소요된다는 모델링 결과를 arXiv 프리프린트로 발표했습니다. 이번 연구는 쇼어 알고리즘을 바탕으로 기존 단일 기기 중심의 분석보다 계산 효율을 높였으나, 현재 존재하지 않는 고성능 양자컴퓨터와 양자 네트워크 기술을 전제로 한 이론적 추정입니다.",
+            "significance": "본 연구는 향후 결함 허용(fault-tolerant) 양자컴퓨터가 실현될 경우 암호화폐의 블록 생성 시간 내에 개인키 탈취가 가능해질 수 있음을 시사하며, 기존 암호 체계의 취약성 범위를 재평가하는 계기를 마련했습니다. 다만, 대규모 양자컴퓨터 편대 구성 및 양자 네트워크 구현 등 기술적 실현 가능성에 대해서는 여전히 미해결 공학적 과제가 남아있음을 보여줍니다.",
+            "evidence_url": "https://thequantuminsider.com/2026/12/09/quantum-computing-study-cuts-bitcoin-key-recovery-estimate-to-21-seconds/"
+          }
+        },
+        {
+          "title": "Rhonexum Launches Cryo-CMOS Switch Matrix for Quantum Computers",
+          "source": [
+            "The Quantum Insider"
+          ],
+          "published_date": "2026-12-09",
+          "source_url": "https://thequantuminsider.com/2026/12/09/rhonexum-launches-first-commercial-product-bernina-sm-bb/",
+          "type": "news",
+          "analysis": null
+        },
+        {
+          "title": "Rosatom to Launch National Cloud Platform for Quantum Computing and Training in 2027",
+          "source": [
+            "Quantum Computing Report"
+          ],
+          "published_date": "2026-12-08",
+          "source_url": "https://quantumcomputingreport.com/rosatom-to-launch-national-cloud-platform-for-quantum-computing-and-training-in-2027/",
+          "type": "news",
+          "analysis": null
+        }
+      ]
+    }
+  ]
+}
