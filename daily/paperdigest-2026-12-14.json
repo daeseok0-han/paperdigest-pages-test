@@ -6,7 +6,7 @@
   "quarter": "2026-Q4",
   "paperdigest_url": "https://paperdigest-members-staging.tinseokhds.workers.dev/",
   "selection": {
-    "limit_per_category": 3,
+    "limit_per_category": 5,
     "limit_per_category_type": "arxiv",
     "journal_limit_total": 5,
     "limit_overrides": {
@@ -55,6 +55,44 @@
             "conclusions": "제안된 방식은 큐비트의 완전한 주파수 제어를 가능하게 하며, 단일 라인을 사용함에도 불구하고 기존의 이중 라인 구조와 대등한 수준인 $6\\times10^{-4}$의 단일 큐비트 게이트 오류와 유사한 결맞음 및 자속 잡음 성능을 달성하였다. 또한, DC 자속 크로스토크를 $3\\times10$ 이하로 감소시키는 효과를 확인하였다.",
             "limitations": "제공된 원문에는 본 기술이 대규모 다중 큐비트 어레이에서 발생할 수 있는 복잡한 주파수 간섭이나 라인 공유 시의 신호 왜곡에 대한 상세 분석은 포함되어 있지 않다. 또한, 제안된 필터 구조의 최적화가 다양한 환경에서도 일관된 성능을 보장할지에 대해서는 추가적인 검증이 필요할 것으로 보인다.",
             "evidence_url": "https://arxiv.org/html/2612.13470"
+          }
+        },
+        {
+          "title": "Rabi-Meissner response of a superconducting qubit",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: Department of Electrical and Computer Engineering, Princeton University, Princeton, NJ 08544, USA",
+          "published_date": "2026-12-08",
+          "source_url": "https://arxiv.org/abs/2612.12653v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 초전도 큐비트 시스템에서 마이스너 효과(Meissner effect)와 라비 진동(Rabi oscillations)을 통합적으로 설명하기 위한 일관된 모델을 제안합니다. 비상대론적 스칼라 양자전기역학을 기반으로 전자기장과 초전도 전하 큐비트의 결합 역학을 수치적으로 해석하였습니다.",
+            "significance": "기존 연구들에서 분리되어 다뤄지던 전자기적 응답과 양자 상태의 변화를 하나의 통일된 틀에서 해석할 수 있게 하였습니다. 이는 초전도 회로의 동적 특성을 보다 정밀하게 예측하고 설계하는 데 기여합니다.",
+            "methods": "쿠롱 게이지 하의 라그랑지안과 하밀토니안을 정의하고, 조셉슨 접합을 2모드 부분공간으로 투영하여 전하 큐비트 모델을 도출했습니다. 3차원 유한요소법(FEM)을 사용하여 모드 함수와 기저 상태 계수를 산출하고, 디락-프렌켈(Dirac-Frenkel) 액션 기반의 근사법으로 시간 변화를 모의했습니다.",
+            "conclusions": "수치 시뮬레이션을 통해 초전도 섬에서의 자기장 스크리닝(마이스너 효과)과 라비-체브론(Rabi-Chevron) 패턴을 성공적으로 도출했습니다. 기하학적 매개변수 조절을 통해 트랜스몬(transmon) 영역에서 쿠퍼 쌍 상자(Cooper pair box) 영역으로의 전이를 확인했습니다.",
+            "limitations": "모델의 단순화를 위해 전하 불균형이 작은 저에너지 상태로 힐베르트 공간을 절단하였으며, 약한 외부 구동이라는 0차 본 근사(Born approximation)를 사용하였습니다. 또한, 수치적 수렴성을 위해 런던 침투 깊이(London penetration depth)를 실제값과 다르게 설정하여 시뮬레이션을 수행하였습니다.",
+            "evidence_url": "https://arxiv.org/html/2612.12653"
+          }
+        },
+        {
+          "title": "Enhanced Josephson diode effect from spin-configuration selection mechanism",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: Government Services and Big Data Management Bureau of Dawu County, Xiaogan 432800, China; Affiliation: Shanghai Institute of Microsystem and Information Technology, Chinese Academy of Sciences, Shanghai 200050, China",
+          "published_date": "2026-12-08",
+          "source_url": "https://arxiv.org/abs/2612.13155v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 반강자성 결합된 이중 양자점 SQUID 구조에서 스핀 구성 선택 메커니즘을 통해 조셉슨 다이오드 효과(Josephson diode effect)를 증폭시키는 방법을 제시한다. 라쉬바 스핀-궤도 결합(SOC)을 통해 삼중항(triplet) 교차 안드리프 반사를 유도하고, 이를 기반으로 상태 간의 비대칭성을 활용하여 다이오드 효율을 향상시켰다.",
+            "significance": "본 연구는 '다-체 가지 선택(many-body branch selection)'이라는 일반적인 물리적 경로를 제안하여 조셉슨 다이오드 성능을 극대화한다. 특히 기존의 패리티(parity) 가지 선택 방식과 상호 보완적인 메커니즘을 확립함으로써, 초전도 소자의 정류 효율을 조절하는 새로운 설계 원리를 제공한다.",
+            "methods": "두 개의 양자점을 병렬로 연결한 SQUID 모델의 미시적 해밀토니안을 구축하고, 딥-서브갭(deep-subgap) 유효 해밀토니안을 유도하였다. 스핀-궤도 결합 각도와 자속(magnetic flux)을 변수로 하여 시스템의 바닥 상태가 일중항(singlet)에서 삼중항으로 전이되는 과정을 수치 해석 및 위상 분석을 통해 검증하였다.",
+            "conclusions": "상대적 스핀-궤도 결합이 교차 안드리프 반사를 통해 삼중항 상태를 안정화하며, 시스템의 비대칭성과 결합하여 정방향 및 역방향 임계 전류의 비대칭성을 극대화함을 확인하였다. 임계 전류의 급격한 변화는 바닥 상태의 일중항-삼중항 교차에서 기인하며, 이는 다이오드 효과를 구현하는 핵심 동력임을 결론지었다.",
+            "limitations": "본 연구는 딥-서브갭 영역과 특정 대칭성 조건을 가정하여 도출된 이론적 결과이다. 소자 내 양자점의 비대칭성과 자속 제어에 크게 의존하므로, 실제 실험 환경에서 발생할 수 있는 노이즈나 온도에 의한 거시적 양자 상태의 붕괴(decoherence) 및 전이의 흐림 현상에 대한 실증적 보완이 필요하다.",
+            "evidence_url": "https://arxiv.org/html/2612.13155"
           }
         },
         {
@@ -116,6 +154,63 @@
             "conclusions": "사후 선택 기법을 적용한 결과, 회로의 이상적인 출력 지원 영역에 포함되는 샘플 비중을 2,262배 향상시키는 성과를 거두었습니다. 단일 소거 복구(single-erasure recovery)를 통해 데이터 세트 내 유효 샘플 수를 12배 증가시켰으며, 이는 시스템의 오류 탐지 기능과 출력 충실도 사이의 트레이드오프 관계를 실증적으로 보여줍니다.",
             "limitations": "본 연구는 사후 선택과 오류 복구 과정에서 상당한 샷(shot) 오버헤드가 발생하여 전체적인 데이터 수집 효율이 제한적입니다. 또한 실험에 사용된 게이트의 충실도와 재구성 과정에서의 물리적 이동 제약은 시스템 규모가 더욱 커질 경우 추가적인 성능 저하 요인으로 작용할 가능성이 있습니다.",
             "evidence_url": "https://arxiv.org/html/2612.14493"
+          }
+        },
+        {
+          "title": "Quantum simulation of the $\\mathbb{Z}_3$ chiral clock model with globally driven Rydberg atom arrays",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: Department of Physics, University of Basel, Klingelbergstrasse 82, 4056 Basel, Switzerland; Affiliation: Saudi Aramco, Dhahran, Saudi Arabia; Affiliation: Physics Department, King Fahd University of Petroleum and Minerals, 31261, Dhahran, Saudi Arabia; Affiliation: Quantum Center, KFUPM, Dhahran, Saudi Arabia; Affiliation: RDIA Chair in Quantum Computing",
+          "published_date": "2026-12-09",
+          "source_url": "https://arxiv.org/abs/2612.15889v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 파라페르미온(parafermion) 에지 모드를 포함하는 $\\mathbb{Z}_3$ 카이랄 클록 모델(Chiral Clock Model, CCM)을 리드버그 원자 배열로 모사하는 방안을 제시합니다. 연구진은 리드버그 원자로 구성된 삼각형 셀을 사용하여 논리적 큐트릿(qutrit)을 인코딩하고, 글로벌 라비 구동과 부가적인 안실라(ancilla) 원자를 통해 모델의 유효 해밀토니안을 구현했습니다.",
+            "significance": "이 연구는 마요라나 모드의 상호작용적 일반화인 파라페르미온을 현재의 리드버그 원자 플랫폼에서 구현할 수 있는 구체적인 경로를 제공합니다. 이는 양자 정보 처리 및 위상 양자 컴퓨터 연구를 위한 새로운 물리적 플랫폼을 구축했다는 점에서 중요한 의의를 갖습니다.",
+            "methods": "리드버그 원자의 단일 여기 매니폴드를 활용해 큐트릿을 정의하고, 라비 드라이브와 보조 원자의 단열 반응을 이용해 $\\mathbb{Z}_3$ 대칭성을 강제로 유지합니다. 유효 해밀토니안과 전체 미시적 해밀토니안의 저에너지 스펙트럼을 정확 대각화(exact diagonalization) 방식으로 비교하여 검증했습니다.",
+            "conclusions": "미시적 리드버그 해밀토니안이 효과적인 CCM과 매우 높은 일치를 보임을 확인했으며, 특히 파라페르미온 에지 모드의 특징인 지수적 에지 갭 폐쇄 현상을 성공적으로 재현했습니다. 제안된 매개변수 영역은 현대 리드버그 원자 실험 장치에서 구현 가능한 수준임을 입증했습니다.",
+            "limitations": "제시된 단열 상태 준비 프로토콜은 현재 상용 하드웨어의 결맞음 시간 제한 내에서 수행하기에는 시간이 다소 길어 실용성에 제약이 있습니다. 또한, 유한 크기 효과로 인해 에지 모드의 특성을 온전히 분리하기 위한 체인 길이에 대한 물리적 요구사항이 존재합니다.",
+            "evidence_url": "https://arxiv.org/html/2612.15889"
+          }
+        },
+        {
+          "title": "Streaming Neural Decoding of Quantum LDPC Codes with Delayed Erasures Information",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: Hefei National Laboratory for Physical Science at the Microscale and Department of Modern Physics, University of Science and Technology of China, Hefei 230026, China; Affiliation: Shanghai Branch, CAS Center for Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Shanghai 201315, China; Affiliation: New Cornerstone Science Laboratory, Shanghai Research Center for Quantum Sciences, Shanghai 201315, China",
+          "published_date": "2026-12-10",
+          "source_url": "https://arxiv.org/abs/2612.16311v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "This study introduces LA-CNN, a loss-aware neural network decoder designed for neutral-atom quantum computing to address the challenge of delayed erasure detection. The method directly infers logical errors from syndromes and delayed loss heralds without requiring shot-dependent error-model reconstruction or iterative solvers.",
+            "significance": "LA-CNN provides a scalable, real-time decoding solution for quantum LDPC codes, achieving performance near an ideal oracle decoder. By maintaining constant inference memory and sub-millisecond latency, it demonstrates practical viability for long-horizon fault-tolerant quantum error correction.",
+            "methods": "The researchers employed circuit-level simulations of the BB72 bivariate bicycle code and rotated surface codes under a gate-cancellation noise model. The LA-CNN architecture utilizes geometry-aware convolutions, residual bottleneck blocks, and a latent-parity readout head, trained offline to map syndromes and heralds to logical-flip logits.",
+            "conclusions": "LA-CNN achieves a per-round, per-logical-qubit error rate of 3.9e-8 at a physical error rate of 10^-3 with 60% loss, outperforming uniform-mixture Relay-BP by 4.4 times. The system enables stable continuous decoding over 9,216 rounds on a consumer GPU with a mean latency of 0.249 ms.",
+            "limitations": "The current benchmarks rely on simulated circuit noise and discrete loss-resolving readout, which may differ from specific hardware-level noise characteristics. While the model is designed to be extensible, performance in real experimental hardware depends on the accuracy of pre-training simulations and potential fine-tuning with device-specific empirical data.",
+            "evidence_url": "https://arxiv.org/html/2612.16311"
+          }
+        },
+        {
+          "title": "Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: QudeLeap Research, Guangzhou, China; Affiliation: The Hong Kong University of Science and Technology (Guangzhou), China; Affiliation: Shanghai Zhongqi Wuliang Quantum Technology Co. Ltd., Shanghai, China; Affiliation: Shanghai Institute of Optics and Fine Mechanics (SIOM), Chinese Academy of Sciences, Shanghai, China",
+          "published_date": "2026-12-10",
+          "source_url": "https://arxiv.org/abs/2612.17014v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 중성 원자 기반 양자 프로세서에서 주요 물리적 오류인 '원자 손실' 문제를 해결하기 위해 ASCEND라는 다중 스케일 컨벌루션 신경망 디코더를 제안합니다. ASCEND는 표면 코드(surface code) 환경에서 손실된 원자를 식별하고 이를 보정하기 위한 실시간 스트리밍 디코딩 및 능동적 원자 교체를 수행합니다.",
+            "significance": "ASCEND는 거리(distance) 19까지 확장 가능한 구조를 통해 기존의 엔벨로프 매칭 디코더 대비 논리적 오류율을 현저히 낮추며, 특히 원자 손실이 빈번한 시스템에서 이론적 한계에 근접한 확장성을 보여줍니다. 이는 중성 원자 큐비트 플랫폼의 결함 허용(fault-tolerant) 양자 컴퓨팅 구현을 가속화하는 중요한 진전입니다.",
+            "methods": "연구팀은 Stim 시뮬레이터를 활용하여 회로 수준의 노이즈 모델을 구현하였으며, 원자 손실, 게이트 오류, 판독 실패 등을 포함한 시나리오를 검증했습니다. 모델은 거리 3에서 19까지 점진적으로 성장(progressive growth)시키며 학습되었고, 피드포워드 컨벌루션만을 사용하여 상태 기억 없이 지속적인 스트리밍 모드로 디코딩을 수행합니다.",
+            "conclusions": "ASCEND는 거리 19에서 엔벨로프 매칭 방식 대비 0.15배 수준의 낮은 논리적 오류율을 달성했으며, 학습된 거리 범위를 넘어선 일반화 성능을 입증했습니다. 또한 원자 교체를 위한 폐루프 제어 전략을 적용했을 때, 루틴 오류율을 기존 대비 절반 가까이 감소시키는 성과를 보였습니다.",
+            "limitations": "본 연구의 성능 평가는 특정 노이즈 모델을 바탕으로 한 시뮬레이션 결과에 의존하며, 실제 하드웨어의 미세한 동적 오류나 복잡한 물리적 환경에 대한 완전한 검증은 포함되지 않았습니다. 또한 제안된 디코더의 특정 성능 향상은 학습 시 설정된 특정 노이즈 파라미터와의 정합성에 따라 달라질 수 있는 여지가 있습니다.",
+            "evidence_url": "https://arxiv.org/html/2612.17014"
           }
         },
         {
@@ -213,6 +308,44 @@
           }
         },
         {
+          "title": "Streaming Neural Decoding of Quantum LDPC Codes with Delayed Erasures Information",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: Hefei National Laboratory for Physical Science at the Microscale and Department of Modern Physics, University of Science and Technology of China, Hefei 230026, China; Affiliation: Shanghai Branch, CAS Center for Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Shanghai 201315, China; Affiliation: New Cornerstone Science Laboratory, Shanghai Research Center for Quantum Sciences, Shanghai 201315, China",
+          "published_date": "2026-12-10",
+          "source_url": "https://arxiv.org/abs/2612.16311v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "This study introduces LA-CNN, a loss-aware neural network decoder designed for neutral-atom quantum computing to address the challenge of delayed erasure detection. The method directly infers logical errors from syndromes and delayed loss heralds without requiring shot-dependent error-model reconstruction or iterative solvers.",
+            "significance": "LA-CNN provides a scalable, real-time decoding solution for quantum LDPC codes, achieving performance near an ideal oracle decoder. By maintaining constant inference memory and sub-millisecond latency, it demonstrates practical viability for long-horizon fault-tolerant quantum error correction.",
+            "methods": "The researchers employed circuit-level simulations of the BB72 bivariate bicycle code and rotated surface codes under a gate-cancellation noise model. The LA-CNN architecture utilizes geometry-aware convolutions, residual bottleneck blocks, and a latent-parity readout head, trained offline to map syndromes and heralds to logical-flip logits.",
+            "conclusions": "LA-CNN achieves a per-round, per-logical-qubit error rate of 3.9e-8 at a physical error rate of 10^-3 with 60% loss, outperforming uniform-mixture Relay-BP by 4.4 times. The system enables stable continuous decoding over 9,216 rounds on a consumer GPU with a mean latency of 0.249 ms.",
+            "limitations": "The current benchmarks rely on simulated circuit noise and discrete loss-resolving readout, which may differ from specific hardware-level noise characteristics. While the model is designed to be extensible, performance in real experimental hardware depends on the accuracy of pre-training simulations and potential fine-tuning with device-specific empirical data.",
+            "evidence_url": "https://arxiv.org/html/2612.16311"
+          }
+        },
+        {
+          "title": "Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: PsiQuantum, 700 Hansen Way, Palo Alto, CA 94304",
+          "published_date": "2026-12-10",
+          "source_url": "https://arxiv.org/abs/2612.16840v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 공유 결합 저해제(covalent warhead)의 글루타치온(GSH) 반응성을 예측하기 위한 양자-고전 하이브리드 워크플로우를 개발하고 검증했습니다. 50개 화합물에 대한 반응 활성화 에너지를 계산하여 밀도범함수이론(DFT)과 결합 클러스터(CCSD/CBS) 모델의 정확도를 비교 분석했습니다.",
+            "significance": "약물 발견 과정에서 필수적인 공유 결합 반응성 예측의 정밀도를 높여, 향후 결함 허용 양자 컴퓨팅(FTQC)이 실질적인 제약 화학에 기여할 수 있는 기반을 마련했습니다. 특히 상관 에너지 오차의 상쇄 현상을 규명하여 양자 컴퓨팅을 통한 보정 필요성을 명확히 했습니다.",
+            "methods": "50개 화합물에 대해 DFT(B97X-D3BJ/6-311+G(d,p)) 및 CCSD/CBS 기반의 활성화 에너지를 도출하고 이를 실험치와 비교했습니다. 또한 4개 화합물에 대해 밀도행렬 재규격화 그룹(DMRG) 계산을 수행하여 결합 클러스터 방법론의 한계를 정량적으로 평가했습니다.",
+            "conclusions": "CCSD/CBS 방식은 1.9 kcal/mol의 MAE를 기록하며 화학적으로 유의미한 예측 성능을 보였으나, 여전히 결합 클러스터법은 최대 7 kcal/mol의 상관 에너지 오차를 보였습니다. 다만 반응물과 전이 상태에서의 오차가 상쇄되어 최종적인 활성화 에너지 오차는 0.6 kcal/mol 이하로 유지됨을 확인했습니다.",
+            "limitations": "본 연구에서 사용된 DMRG는 참조 데이터로서 매우 정확하지만, 더 큰 활성 공간에서는 결합 차원 절단 오차가 발생할 수 있습니다. 또한 상관 에너지 오차 상쇄 효과는 사전에 예측이 불가능하므로, 모든 분자 시스템에서 동일한 정확도를 보장할 수는 없다는 한계가 있습니다.",
+            "evidence_url": "https://arxiv.org/html/2612.16840"
+          }
+        },
+        {
           "title": "Scalable testing of quantum error correction",
           "source": [
             "Quantum"
@@ -290,6 +423,43 @@
             "conclusions": "제안된 VQA는 고전적인 LU 분해 기반 해석이나 유한 차분법 결과와 오차율 10^-3 수준의 우수한 일치를 보였습니다. 특히 업윈드 기법을 적용하여 대류 지배 환경에서도 안정적인 수치해를 산출함을 확인했습니다.",
             "limitations": "초기 영점 교차 위치를 알고 있어야 하며 CFL 수가 1보다 작아야 한다는 제약이 있습니다. 또한 진폭 인코딩의 특성상 공간 분해능이 높아질수록 필요한 샷 수가 증가하며, 향후 실제 하드웨어 노이즈에 대한 추가적인 검증이 필요합니다.",
             "evidence_url": "https://arxiv.org/html/2612.13489"
+          }
+        },
+        {
+          "title": "Real Revenue, Not Yet Advantage: A Three-Lens Assessment of Quantum Computing's Commercial Readiness",
+          "source": [
+            "arXiv"
+          ],
+          "published_date": "2026-12-10",
+          "source_url": "https://arxiv.org/abs/2612.16533v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 양자 컴퓨팅 산업의 상업적 준비 상태를 평가하기 위해 기술, 응용, 비즈니스라는 세 가지 렌즈를 통합한 새로운 프레임워크를 제안합니다. 이를 7개의 상장된 양자 컴퓨팅 기업과 정부 프로그램에 적용하여 현재 양자 기술이 상업적 가치를 창출하고 있는지, 그리고 그 동력이 무엇인지 분석했습니다.",
+            "significance": "기존의 물리적 큐비트 수나 모호한 성숙도 단계 측정 방식에서 벗어나, 오류 수정 방식과 실제 수익 창출 동기를 결합한 다차원적 평가 기준을 제시했다는 점에 의의가 있습니다. 이를 통해 양자 산업 내 상업적 수익의 실체를 구체적이고 객관적으로 규명하였습니다.",
+            "methods": "2026년 3분기 재무 보고서와 공개 기술 논문을 바탕으로 7개 주요 상장 기업의 데이터를 수집하고 수익을 6가지 범주로 분류했습니다. 기술적 렌즈는 논리적 큐비트와 코드 거리, 오류 수정 및 후처리(postselection) 사용 여부를 기준으로 평가하며, 기업 간 비교 가능성을 높였습니다.",
+            "conclusions": "현재 양자 컴퓨팅 수익은 정부 조달, 연구, 기업 탐색적 예산이 지배하고 있으며 실제 운영 목적의 상업적 생산은 극히 제한적입니다. 기술적으로는 큰 규모의 논리적 큐비트 시연이 대부분 후처리에 의존하고 있어, 실제 오류 수정 성능과 상업적 기대 가치 사이에는 상당한 간극이 존재함을 확인했습니다.",
+            "limitations": "본 분석은 7개 상장 기업에 국한된 자료를 기반으로 하므로 전체 양자 산업의 현황을 완전히 대변하지는 못합니다. 또한 기업의 공시 자료에 의존하는 분류 체계상, 공개되지 않은 기업 내 생산적 활용 사례가 탐색적 연구로 과소평가될 가능성을 완전히 배제할 수 없습니다.",
+            "evidence_url": "https://arxiv.org/html/2612.16533"
+          }
+        },
+        {
+          "title": "Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery",
+          "source": [
+            "arXiv"
+          ],
+          "affiliations": "Affiliation: PsiQuantum, 700 Hansen Way, Palo Alto, CA 94304",
+          "published_date": "2026-12-10",
+          "source_url": "https://arxiv.org/abs/2612.16840v1",
+          "type": "arxiv",
+          "analysis": {
+            "evidence": "fulltext",
+            "summary": "본 연구는 공유 결합 저해제(covalent warhead)의 글루타치온(GSH) 반응성을 예측하기 위한 양자-고전 하이브리드 워크플로우를 개발하고 검증했습니다. 50개 화합물에 대한 반응 활성화 에너지를 계산하여 밀도범함수이론(DFT)과 결합 클러스터(CCSD/CBS) 모델의 정확도를 비교 분석했습니다.",
+            "significance": "약물 발견 과정에서 필수적인 공유 결합 반응성 예측의 정밀도를 높여, 향후 결함 허용 양자 컴퓨팅(FTQC)이 실질적인 제약 화학에 기여할 수 있는 기반을 마련했습니다. 특히 상관 에너지 오차의 상쇄 현상을 규명하여 양자 컴퓨팅을 통한 보정 필요성을 명확히 했습니다.",
+            "methods": "50개 화합물에 대해 DFT(B97X-D3BJ/6-311+G(d,p)) 및 CCSD/CBS 기반의 활성화 에너지를 도출하고 이를 실험치와 비교했습니다. 또한 4개 화합물에 대해 밀도행렬 재규격화 그룹(DMRG) 계산을 수행하여 결합 클러스터 방법론의 한계를 정량적으로 평가했습니다.",
+            "conclusions": "CCSD/CBS 방식은 1.9 kcal/mol의 MAE를 기록하며 화학적으로 유의미한 예측 성능을 보였으나, 여전히 결합 클러스터법은 최대 7 kcal/mol의 상관 에너지 오차를 보였습니다. 다만 반응물과 전이 상태에서의 오차가 상쇄되어 최종적인 활성화 에너지 오차는 0.6 kcal/mol 이하로 유지됨을 확인했습니다.",
+            "limitations": "본 연구에서 사용된 DMRG는 참조 데이터로서 매우 정확하지만, 더 큰 활성 공간에서는 결합 차원 절단 오차가 발생할 수 있습니다. 또한 상관 에너지 오차 상쇄 효과는 사전에 예측이 불가능하므로, 모든 분자 시스템에서 동일한 정확도를 보장할 수는 없다는 한계가 있습니다.",
+            "evidence_url": "https://arxiv.org/html/2612.16840"
           }
         },
         {
